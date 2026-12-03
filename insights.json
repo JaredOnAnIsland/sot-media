@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02 09:23 UTC",
- "updated_epoch": 1796203383,
+ "updated": "2026-12-03 13:48 UTC",
+ "updated_epoch": 1796305721,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 24,
   "follows_count": 11,
-  "media_count": 72
+  "media_count": 73
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -51,7 +51,8 @@
   "2026-11-28": 23,
   "2026-11-29": 23,
   "2026-12-01": 23,
-  "2026-12-02": 24
+  "2026-12-02": 24,
+  "2026-12-03": 24
  },
  "metrics": [
   "views",
@@ -72,39 +73,55 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 102,
+ "calls": 103,
  "reels": [
+  {
+   "id": "18021301305040009",
+   "permalink": "https://www.instagram.com/reel/DgdytZwtYuq/",
+   "timestamp": "2026-12-03T00:00:51+0000",
+   "caption": "Denny's seasons its grills with vegetable oil from its fryers and with bacon.",
+   "views": 225,
+   "reach": 166,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 9099,
+   "ig_reels_video_view_total_time": 1501477,
+   "reels_skip_rate": 37.6
+  },
   {
    "id": "17978077407153876",
    "permalink": "https://www.instagram.com/reel/DgbN6aeBm55/",
    "timestamp": "2026-12-02T00:00:49+0000",
    "caption": "Chili's fried items are prepared in 100% soybean oil.",
-   "views": 1887,
-   "reach": 1330,
+   "views": 1916,
+   "reach": 1349,
    "likes": 12,
    "comments": 0,
    "shares": 7,
    "saved": 0,
    "total_interactions": 20,
-   "ig_reels_avg_watch_time": 9281,
-   "ig_reels_video_view_total_time": 12436695,
-   "reels_skip_rate": 38.5
+   "ig_reels_avg_watch_time": 9253,
+   "ig_reels_video_view_total_time": 12612888,
+   "reels_skip_rate": 38.3
   },
   {
    "id": "18479862034186956",
    "permalink": "https://www.instagram.com/reel/DgYpIAdhtJ6/",
    "timestamp": "2026-12-01T00:00:48+0000",
    "caption": "Panera's Greek dressing is soybean oil first. Olive oil comes fourth.",
-   "views": 168,
-   "reach": 141,
+   "views": 169,
+   "reach": 142,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4957,
-   "ig_reels_video_view_total_time": 689161,
-   "reels_skip_rate": 66.9
+   "ig_reels_avg_watch_time": 4963,
+   "ig_reels_video_view_total_time": 694840,
+   "reels_skip_rate": 66.4
   },
   {
    "id": "18115676678146760",
@@ -127,15 +144,15 @@
    "permalink": "https://www.instagram.com/reel/DgTfhRuBEnq/",
    "timestamp": "2026-11-29T00:00:47+0000",
    "caption": "IHOP's fried egg lists liquid and hydrogenated soybean oil right after the eggs.",
-   "views": 2368,
-   "reach": 1693,
+   "views": 2377,
+   "reach": 1698,
    "likes": 15,
    "comments": 1,
    "shares": 1,
    "saved": 0,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 10294,
-   "ig_reels_video_view_total_time": 17346594,
+   "ig_reels_avg_watch_time": 10302,
+   "ig_reels_video_view_total_time": 17442458,
    "reels_skip_rate": 34.4
   },
   {
@@ -143,15 +160,15 @@
    "permalink": "https://www.instagram.com/reel/DgQ616Sq3xn/",
    "timestamp": "2026-11-28T00:01:50+0000",
    "caption": "Five Guys fries in 100% refined peanut oil, and it cooks its fries twice.",
-   "views": 2470,
-   "reach": 1606,
+   "views": 2471,
+   "reach": 1608,
    "likes": 10,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 11078,
-   "ig_reels_video_view_total_time": 17881014,
+   "ig_reels_avg_watch_time": 11072,
+   "ig_reels_video_view_total_time": 17881721,
    "reels_skip_rate": 26.6
   },
   {
@@ -207,15 +224,15 @@
    "permalink": "https://www.instagram.com/reel/DgGnj8UD7yg/",
    "timestamp": "2026-11-24T00:00:44+0000",
    "caption": "Butterball's own fried turkey recipes call for peanut oil, and peanuts are legum",
-   "views": 1767,
-   "reach": 1299,
+   "views": 1769,
+   "reach": 1301,
    "likes": 7,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 12087,
-   "ig_reels_video_view_total_time": 15714283,
+   "ig_reels_avg_watch_time": 12080,
+   "ig_reels_video_view_total_time": 15716925,
    "reels_skip_rate": 32.8
   },
   {
@@ -255,32 +272,32 @@
    "permalink": "https://www.instagram.com/reel/Df-5KvcEx3Z/",
    "timestamp": "2026-11-21T00:00:50+0000",
    "caption": "Mashed potatoes, least to most seed oil, from each chain's own nutrition numbers",
-   "views": 1896,
-   "reach": 1349,
+   "views": 1899,
+   "reach": 1350,
    "likes": 6,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 9348,
-   "ig_reels_video_view_total_time": 12405530,
-   "reels_skip_rate": 34.8
+   "ig_reels_avg_watch_time": 9344,
+   "ig_reels_video_view_total_time": 12408961,
+   "reels_skip_rate": 34.9
   },
   {
    "id": "18075237524777365",
    "permalink": "https://www.instagram.com/reel/Df8Uc27EgWB/",
    "timestamp": "2026-11-20T00:01:28+0000",
    "caption": "Marie Callender's Crispy Green Beans: 52 g of fat and 12 g saturated on the chai",
-   "views": 169,
-   "reach": 135,
+   "views": 170,
+   "reach": 136,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6261,
-   "ig_reels_video_view_total_time": 851554,
-   "reels_skip_rate": 46.3
+   "ig_reels_avg_watch_time": 6218,
+   "ig_reels_video_view_total_time": 851890,
+   "reels_skip_rate": 46.7
   },
   {
    "id": "18121666612986631",
@@ -4259,7 +4276,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 147,
-    "read": "2026-12-02"
+    "read": "2026-12-03"
    },
    "2026-11-27": {
     "views": 2323,
@@ -4277,7 +4294,7 @@
     "profile_links_taps": 0,
     "reach_followers": 1,
     "reach_non_followers": 1531,
-    "read": "2026-12-02"
+    "read": "2026-12-03"
    },
    "2026-11-28": {
     "views": 2175,
@@ -4295,7 +4312,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 1584,
-    "read": "2026-12-02"
+    "read": "2026-12-03"
    },
    "2026-11-29": {
     "views": 477,
@@ -4313,7 +4330,7 @@
     "profile_links_taps": 0,
     "reach_followers": 5,
     "reach_non_followers": 344,
-    "read": "2026-12-02"
+    "read": "2026-12-03"
    },
    "2026-11-30": {
     "views": 238,
@@ -4331,7 +4348,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 187,
-    "read": "2026-12-02"
+    "read": "2026-12-03"
    },
    "2026-12-01": {
     "views": 1865,
@@ -4349,7 +4366,25 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 1335,
-    "read": "2026-12-02"
+    "read": "2026-12-03"
+   },
+   "2026-12-02": {
+    "views": 270,
+    "reach": 199,
+    "accounts_engaged": 0,
+    "total_interactions": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 0,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 2,
+    "reach_non_followers": 197,
+    "read": "2026-12-03"
    }
   }
  }
