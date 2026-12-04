@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03 13:48 UTC",
- "updated_epoch": 1796305721,
+ "updated": "2026-12-04 19:52 UTC",
+ "updated_epoch": 1796413967,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 24,
   "follows_count": 11,
-  "media_count": 73
+  "media_count": 74
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -52,7 +52,8 @@
   "2026-11-29": 23,
   "2026-12-01": 23,
   "2026-12-02": 24,
-  "2026-12-03": 24
+  "2026-12-03": 24,
+  "2026-12-04": 24
  },
  "metrics": [
   "views",
@@ -73,38 +74,54 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 103,
+ "calls": 104,
  "reels": [
   {
-   "id": "18021301305040009",
-   "permalink": "https://www.instagram.com/reel/DgdytZwtYuq/",
-   "timestamp": "2026-12-03T00:00:51+0000",
-   "caption": "Denny's seasons its grills with vegetable oil from its fryers and with bacon.",
-   "views": 225,
-   "reach": 166,
+   "id": "18118034885173147",
+   "permalink": "https://www.instagram.com/reel/DggXgSST6sE/",
+   "timestamp": "2026-12-04T00:00:51+0000",
+   "caption": "Sonic has an oil just for its buns, and it starts with soybean oil.",
+   "views": 275,
+   "reach": 210,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 9099,
-   "ig_reels_video_view_total_time": 1501477,
-   "reels_skip_rate": 37.6
+   "ig_reels_avg_watch_time": 26098,
+   "ig_reels_video_view_total_time": 5454673,
+   "reels_skip_rate": 39.7
+  },
+  {
+   "id": "18021301305040009",
+   "permalink": "https://www.instagram.com/reel/DgdytZwtYuq/",
+   "timestamp": "2026-12-03T00:00:51+0000",
+   "caption": "Denny's seasons its grills with vegetable oil from its fryers and with bacon.",
+   "views": 228,
+   "reach": 170,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 9024,
+   "ig_reels_video_view_total_time": 1507036,
+   "reels_skip_rate": 38.3
   },
   {
    "id": "17978077407153876",
    "permalink": "https://www.instagram.com/reel/DgbN6aeBm55/",
    "timestamp": "2026-12-02T00:00:49+0000",
    "caption": "Chili's fried items are prepared in 100% soybean oil.",
-   "views": 1916,
-   "reach": 1349,
+   "views": 1919,
+   "reach": 1353,
    "likes": 12,
    "comments": 0,
    "shares": 7,
    "saved": 0,
    "total_interactions": 20,
-   "ig_reels_avg_watch_time": 9253,
-   "ig_reels_video_view_total_time": 12612888,
+   "ig_reels_avg_watch_time": 9252,
+   "ig_reels_video_view_total_time": 12629318,
    "reels_skip_rate": 38.3
   },
   {
@@ -128,31 +145,31 @@
    "permalink": "https://www.instagram.com/reel/DgWEUhOBEyg/",
    "timestamp": "2026-11-30T00:00:37+0000",
    "caption": "Half beats zero. Cut your seed oil in half, one easy swap a week: the butter dis",
-   "views": 275,
-   "reach": 215,
+   "views": 277,
+   "reach": 216,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6805,
-   "ig_reels_video_view_total_time": 1463233,
-   "reels_skip_rate": 45.6
+   "ig_reels_avg_watch_time": 6790,
+   "ig_reels_video_view_total_time": 1466787,
+   "reels_skip_rate": 45.8
   },
   {
    "id": "18128200618721949",
    "permalink": "https://www.instagram.com/reel/DgTfhRuBEnq/",
    "timestamp": "2026-11-29T00:00:47+0000",
    "caption": "IHOP's fried egg lists liquid and hydrogenated soybean oil right after the eggs.",
-   "views": 2377,
-   "reach": 1698,
+   "views": 2381,
+   "reach": 1704,
    "likes": 15,
    "comments": 1,
    "shares": 1,
    "saved": 0,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 10302,
-   "ig_reels_video_view_total_time": 17442458,
+   "ig_reels_avg_watch_time": 10292,
+   "ig_reels_video_view_total_time": 17465988,
    "reels_skip_rate": 34.4
   },
   {
@@ -176,16 +193,16 @@
    "permalink": "https://www.instagram.com/reel/DgOV8ahCvI2/",
    "timestamp": "2026-11-27T00:00:51+0000",
    "caption": "All-vegetable shortening's own label: 6 g of polyunsaturated fat per tablespoon ",
-   "views": 179,
-   "reach": 163,
+   "views": 180,
+   "reach": 164,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5477,
-   "ig_reels_video_view_total_time": 887424,
-   "reels_skip_rate": 50
+   "ig_reels_avg_watch_time": 5446,
+   "ig_reels_video_view_total_time": 887789,
+   "reels_skip_rate": 50.3
   },
   {
    "id": "18084954896549647",
@@ -240,15 +257,15 @@
    "permalink": "https://www.instagram.com/reel/DgEC2SHknpT/",
    "timestamp": "2026-11-23T00:01:30+0000",
    "caption": "Jersey Mike's olive oil blend is vegetable oil, soybean and/or canola, with oliv",
-   "views": 1907,
-   "reach": 1358,
+   "views": 1908,
+   "reach": 1360,
    "likes": 2,
    "comments": 0,
    "shares": 1,
    "saved": 1,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 9275,
-   "ig_reels_video_view_total_time": 12614513,
+   "ig_reels_avg_watch_time": 9273,
+   "ig_reels_video_view_total_time": 12621557,
    "reels_skip_rate": 35.9
   },
   {
@@ -4294,7 +4311,7 @@
     "profile_links_taps": 0,
     "reach_followers": 1,
     "reach_non_followers": 1531,
-    "read": "2026-12-03"
+    "read": "2026-12-04"
    },
    "2026-11-28": {
     "views": 2175,
@@ -4312,7 +4329,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 1584,
-    "read": "2026-12-03"
+    "read": "2026-12-04"
    },
    "2026-11-29": {
     "views": 477,
@@ -4330,7 +4347,7 @@
     "profile_links_taps": 0,
     "reach_followers": 5,
     "reach_non_followers": 344,
-    "read": "2026-12-03"
+    "read": "2026-12-04"
    },
    "2026-11-30": {
     "views": 238,
@@ -4348,7 +4365,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 187,
-    "read": "2026-12-03"
+    "read": "2026-12-04"
    },
    "2026-12-01": {
     "views": 1865,
@@ -4366,7 +4383,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 1335,
-    "read": "2026-12-03"
+    "read": "2026-12-04"
    },
    "2026-12-02": {
     "views": 270,
@@ -4384,7 +4401,25 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 197,
-    "read": "2026-12-03"
+    "read": "2026-12-04"
+   },
+   "2026-12-03": {
+    "views": 218,
+    "reach": 176,
+    "accounts_engaged": 0,
+    "total_interactions": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 3,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 4,
+    "reach_non_followers": 172,
+    "read": "2026-12-04"
    }
   }
  }
