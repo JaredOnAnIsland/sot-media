@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04 19:52 UTC",
- "updated_epoch": 1796413967,
+ "updated": "2026-12-05 19:28 UTC",
+ "updated_epoch": 1796498916,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 24,
   "follows_count": 11,
-  "media_count": 74
+  "media_count": 75
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -53,7 +53,8 @@
   "2026-12-01": 23,
   "2026-12-02": 24,
   "2026-12-03": 24,
-  "2026-12-04": 24
+  "2026-12-04": 24,
+  "2026-12-05": 24
  },
  "metrics": [
   "views",
@@ -74,23 +75,39 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 104,
+ "calls": 105,
  "reels": [
+  {
+   "id": "18428924281152410",
+   "permalink": "https://www.instagram.com/reel/Dgi8TNMtr99/",
+   "timestamp": "2026-12-05T00:00:42+0000",
+   "caption": "Long John Silver's says some items served at its locations may be cooked in anim",
+   "views": 1764,
+   "reach": 1254,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 7,
+   "ig_reels_avg_watch_time": 9539,
+   "ig_reels_video_view_total_time": 12114662,
+   "reels_skip_rate": 37.4
+  },
   {
    "id": "18118034885173147",
    "permalink": "https://www.instagram.com/reel/DggXgSST6sE/",
    "timestamp": "2026-12-04T00:00:51+0000",
    "caption": "Sonic has an oil just for its buns, and it starts with soybean oil.",
-   "views": 275,
-   "reach": 210,
+   "views": 290,
+   "reach": 221,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 26098,
-   "ig_reels_video_view_total_time": 5454673,
-   "reels_skip_rate": 39.7
+   "ig_reels_avg_watch_time": 25644,
+   "ig_reels_video_view_total_time": 5616075,
+   "reels_skip_rate": 41.1
   },
   {
    "id": "18021301305040009",
@@ -113,16 +130,16 @@
    "permalink": "https://www.instagram.com/reel/DgbN6aeBm55/",
    "timestamp": "2026-12-02T00:00:49+0000",
    "caption": "Chili's fried items are prepared in 100% soybean oil.",
-   "views": 1919,
+   "views": 1920,
    "reach": 1353,
    "likes": 12,
    "comments": 0,
    "shares": 7,
    "saved": 0,
    "total_interactions": 20,
-   "ig_reels_avg_watch_time": 9252,
-   "ig_reels_video_view_total_time": 12629318,
-   "reels_skip_rate": 38.3
+   "ig_reels_avg_watch_time": 9247,
+   "ig_reels_video_view_total_time": 12632120,
+   "reels_skip_rate": 38.4
   },
   {
    "id": "18479862034186956",
@@ -161,16 +178,16 @@
    "permalink": "https://www.instagram.com/reel/DgTfhRuBEnq/",
    "timestamp": "2026-11-29T00:00:47+0000",
    "caption": "IHOP's fried egg lists liquid and hydrogenated soybean oil right after the eggs.",
-   "views": 2381,
-   "reach": 1704,
+   "views": 2394,
+   "reach": 1716,
    "likes": 15,
    "comments": 1,
    "shares": 1,
    "saved": 0,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 10292,
-   "ig_reels_video_view_total_time": 17465988,
-   "reels_skip_rate": 34.4
+   "ig_reels_avg_watch_time": 10305,
+   "ig_reels_video_view_total_time": 17570722,
+   "reels_skip_rate": 34.3
   },
   {
    "id": "18039507251888285",
@@ -209,31 +226,31 @@
    "permalink": "https://www.instagram.com/reel/DgLxIuysNEO/",
    "timestamp": "2026-11-26T00:00:48+0000",
    "caption": "Golden Corral was open on Thanksgiving 2025 at participating locations (call ahe",
-   "views": 158,
-   "reach": 139,
+   "views": 160,
+   "reach": 141,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5169,
-   "ig_reels_video_view_total_time": 702993,
-   "reels_skip_rate": 57.4
+   "ig_reels_avg_watch_time": 5102,
+   "ig_reels_video_view_total_time": 704202,
+   "reels_skip_rate": 58
   },
   {
    "id": "18234021868328942",
    "permalink": "https://www.instagram.com/reel/DgJMZCiEkyy/",
    "timestamp": "2026-11-25T00:01:11+0000",
    "caption": "Cracker Barrel's own allergen guide labels its fried column \"Fried (Soybean Oil)",
-   "views": 1935,
-   "reach": 1351,
+   "views": 1937,
+   "reach": 1353,
    "likes": 9,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 8487,
-   "ig_reels_video_view_total_time": 11338787,
+   "ig_reels_avg_watch_time": 8478,
+   "ig_reels_video_view_total_time": 11344060,
    "reels_skip_rate": 35.9
   },
   {
@@ -273,16 +290,16 @@
    "permalink": "https://www.instagram.com/reel/DgBeBjngD_c/",
    "timestamp": "2026-11-22T00:01:19+0000",
    "caption": "Gravy is not where the seed oil is. USDA's canned, ready-to-serve turkey gravy: ",
-   "views": 1929,
-   "reach": 1322,
+   "views": 1930,
+   "reach": 1324,
    "likes": 13,
    "comments": 0,
    "shares": 0,
    "saved": 1,
    "total_interactions": 14,
-   "ig_reels_avg_watch_time": 10331,
-   "ig_reels_video_view_total_time": 13668038,
-   "reels_skip_rate": 29.4
+   "ig_reels_avg_watch_time": 10323,
+   "ig_reels_video_view_total_time": 13668824,
+   "reels_skip_rate": 29.5
   },
   {
    "id": "17893810446687380",
@@ -433,15 +450,15 @@
    "permalink": "https://www.instagram.com/reel/DfnuAUmnDuf/",
    "timestamp": "2026-11-12T00:00:46+0000",
    "caption": "Two of Chipotle's 53 real ingredients are seed oils: canola oil and high oleic s",
-   "views": 1774,
+   "views": 1775,
    "reach": 1258,
    "likes": 8,
    "comments": 0,
    "shares": 0,
    "saved": 1,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 9696,
-   "ig_reels_video_view_total_time": 12295507,
+   "ig_reels_avg_watch_time": 9694,
+   "ig_reels_video_view_total_time": 12301886,
    "reels_skip_rate": 33.6
   },
   {
@@ -577,16 +594,16 @@
    "permalink": "https://www.instagram.com/reel/DfQi2vEFYkb/",
    "timestamp": "2026-11-03T00:00:47+0000",
    "caption": "Portillo's says its french fries are not vegan, because they're cooked in beef t",
-   "views": 707,
-   "reach": 490,
+   "views": 708,
+   "reach": 492,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 9854,
-   "ig_reels_video_view_total_time": 4799127,
-   "reels_skip_rate": 37.9
+   "ig_reels_avg_watch_time": 9838,
+   "ig_reels_video_view_total_time": 4801169,
+   "reels_skip_rate": 38
   },
   {
    "id": "18644670916012482",
@@ -4329,7 +4346,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 1584,
-    "read": "2026-12-04"
+    "read": "2026-12-05"
    },
    "2026-11-29": {
     "views": 477,
@@ -4347,7 +4364,7 @@
     "profile_links_taps": 0,
     "reach_followers": 5,
     "reach_non_followers": 344,
-    "read": "2026-12-04"
+    "read": "2026-12-05"
    },
    "2026-11-30": {
     "views": 238,
@@ -4365,7 +4382,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 187,
-    "read": "2026-12-04"
+    "read": "2026-12-05"
    },
    "2026-12-01": {
     "views": 1865,
@@ -4383,7 +4400,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 1335,
-    "read": "2026-12-04"
+    "read": "2026-12-05"
    },
    "2026-12-02": {
     "views": 270,
@@ -4401,7 +4418,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 197,
-    "read": "2026-12-04"
+    "read": "2026-12-05"
    },
    "2026-12-03": {
     "views": 218,
@@ -4419,7 +4436,25 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 172,
-    "read": "2026-12-04"
+    "read": "2026-12-05"
+   },
+   "2026-12-04": {
+    "views": 870,
+    "reach": 623,
+    "accounts_engaged": 4,
+    "total_interactions": 3,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 2,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 5,
+    "reach_non_followers": 617,
+    "read": "2026-12-05"
    }
   }
  }
