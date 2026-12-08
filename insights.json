@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06 19:29 UTC",
- "updated_epoch": 1796585352,
+ "updated": "2026-12-08 00:45 UTC",
+ "updated_epoch": 1796690720,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 24,
   "follows_count": 11,
-  "media_count": 76
+  "media_count": 78
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -55,7 +55,8 @@
   "2026-12-03": 24,
   "2026-12-04": 24,
   "2026-12-05": 24,
-  "2026-12-06": 24
+  "2026-12-06": 24,
+  "2026-12-08": 24
  },
  "metrics": [
   "views",
@@ -76,22 +77,54 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 106,
+ "calls": 108,
  "reels": [
+  {
+   "id": "17924165244244296",
+   "permalink": "https://www.instagram.com/reel/DgqqvzmzKes/",
+   "timestamp": "2026-12-08T00:01:21+0000",
+   "caption": "Domino's pizza sauce has soybean oil in it, and the hand tossed crust has soybea",
+   "views": 115,
+   "reach": 13,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3605,
+   "ig_reels_video_view_total_time": 46873,
+   "reels_skip_rate": 8.5
+  },
+  {
+   "id": "18136319629685784",
+   "permalink": "https://www.instagram.com/reel/DgoF45MBsfn/",
+   "timestamp": "2026-12-07T00:00:52+0000",
+   "caption": "El Pollo Loco says soybean oil is used for cooking and preparing menu items in i",
+   "views": 375,
+   "reach": 293,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 7049,
+   "ig_reels_video_view_total_time": 2072418,
+   "reels_skip_rate": 48.6
+  },
   {
    "id": "18509859502097709",
    "permalink": "https://www.instagram.com/reel/DglhGe0SJPf/",
    "timestamp": "2026-12-06T00:00:54+0000",
    "caption": "Applebee's lists the fryer oil in its fries: liquid and hydrogenated soybean oil",
-   "views": 2196,
-   "reach": 1537,
-   "likes": 5,
+   "views": 2204,
+   "reach": 1541,
+   "likes": 6,
    "comments": 0,
    "shares": 0,
    "saved": 1,
-   "total_interactions": 7,
-   "ig_reels_avg_watch_time": 9019,
-   "ig_reels_video_view_total_time": 13853444,
+   "total_interactions": 8,
+   "ig_reels_avg_watch_time": 8996,
+   "ig_reels_video_view_total_time": 13890356,
    "reels_skip_rate": 34.9
   },
   {
@@ -99,16 +132,16 @@
    "permalink": "https://www.instagram.com/reel/Dgi8TNMtr99/",
    "timestamp": "2026-12-05T00:00:42+0000",
    "caption": "Long John Silver's says some items served at its locations may be cooked in anim",
-   "views": 1766,
-   "reach": 1260,
+   "views": 1769,
+   "reach": 1262,
    "likes": 7,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 9540,
-   "ig_reels_video_view_total_time": 12126397,
-   "reels_skip_rate": 37.3
+   "ig_reels_avg_watch_time": 9550,
+   "ig_reels_video_view_total_time": 12148755,
+   "reels_skip_rate": 37.4
   },
   {
    "id": "18118034885173147",
@@ -163,16 +196,16 @@
    "permalink": "https://www.instagram.com/reel/DgYpIAdhtJ6/",
    "timestamp": "2026-12-01T00:00:48+0000",
    "caption": "Panera's Greek dressing is soybean oil first. Olive oil comes fourth.",
-   "views": 169,
-   "reach": 142,
+   "views": 170,
+   "reach": 143,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4963,
-   "ig_reels_video_view_total_time": 694840,
-   "reels_skip_rate": 66.4
+   "ig_reels_avg_watch_time": 4935,
+   "ig_reels_video_view_total_time": 695967,
+   "reels_skip_rate": 66.7
   },
   {
    "id": "18115676678146760",
@@ -195,15 +228,15 @@
    "permalink": "https://www.instagram.com/reel/DgTfhRuBEnq/",
    "timestamp": "2026-11-29T00:00:47+0000",
    "caption": "IHOP's fried egg lists liquid and hydrogenated soybean oil right after the eggs.",
-   "views": 2395,
+   "views": 2399,
    "reach": 1716,
    "likes": 15,
    "comments": 1,
    "shares": 1,
    "saved": 0,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 10308,
-   "ig_reels_video_view_total_time": 17587032,
+   "ig_reels_avg_watch_time": 10324,
+   "ig_reels_video_view_total_time": 17634805,
    "reels_skip_rate": 34.3
   },
   {
@@ -227,16 +260,16 @@
    "permalink": "https://www.instagram.com/reel/DgOV8ahCvI2/",
    "timestamp": "2026-11-27T00:00:51+0000",
    "caption": "All-vegetable shortening's own label: 6 g of polyunsaturated fat per tablespoon ",
-   "views": 180,
-   "reach": 164,
+   "views": 181,
+   "reach": 165,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5446,
-   "ig_reels_video_view_total_time": 887789,
-   "reels_skip_rate": 50.3
+   "ig_reels_avg_watch_time": 5422,
+   "ig_reels_video_view_total_time": 889328,
+   "reels_skip_rate": 50.6
   },
   {
    "id": "18084954896549647",
@@ -675,15 +708,15 @@
    "permalink": "https://www.instagram.com/reel/DfGIz1ekzOO/",
    "timestamp": "2026-10-29T23:00:47+0000",
    "caption": "In-N-Out's fries are cooked in 100% sunflower oil, and sunflower oil is a seed o",
-   "views": 2138,
-   "reach": 1480,
+   "views": 2140,
+   "reach": 1483,
    "likes": 10,
    "comments": 2,
    "shares": 0,
    "saved": 0,
    "total_interactions": 14,
-   "ig_reels_avg_watch_time": 8573,
-   "ig_reels_video_view_total_time": 12662481,
+   "ig_reels_avg_watch_time": 8581,
+   "ig_reels_video_view_total_time": 12683989,
    "reels_skip_rate": 42.2
   },
   {
@@ -4399,7 +4432,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 187,
-    "read": "2026-12-06"
+    "read": "2026-12-08"
    },
    "2026-12-01": {
     "views": 1865,
@@ -4417,7 +4450,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 1335,
-    "read": "2026-12-06"
+    "read": "2026-12-08"
    },
    "2026-12-02": {
     "views": 270,
@@ -4435,7 +4468,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 197,
-    "read": "2026-12-06"
+    "read": "2026-12-08"
    },
    "2026-12-03": {
     "views": 218,
@@ -4453,7 +4486,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 172,
-    "read": "2026-12-06"
+    "read": "2026-12-08"
    },
    "2026-12-04": {
     "views": 870,
@@ -4471,7 +4504,7 @@
     "profile_links_taps": 0,
     "reach_followers": 5,
     "reach_non_followers": 617,
-    "read": "2026-12-06"
+    "read": "2026-12-08"
    },
    "2026-12-05": {
     "views": 1368,
@@ -4489,7 +4522,25 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 964,
-    "read": "2026-12-06"
+    "read": "2026-12-08"
+   },
+   "2026-12-06": {
+    "views": 1905,
+    "reach": 1364,
+    "accounts_engaged": 10,
+    "total_interactions": 8,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "reposts": 1,
+    "replies": 0,
+    "profile_views": 0,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 3,
+    "reach_non_followers": 1362,
+    "read": "2026-12-08"
    }
   }
  }
