@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11 04:42 UTC",
- "updated_epoch": 1796964170,
+ "updated": "2026-12-12 04:28 UTC",
+ "updated_epoch": 1797049733,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 25,
   "follows_count": 10,
-  "media_count": 81
+  "media_count": 82
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -58,7 +58,8 @@
   "2026-12-06": 24,
   "2026-12-08": 25,
   "2026-12-10": 25,
-  "2026-12-11": 25
+  "2026-12-11": 25,
+  "2026-12-12": 25
  },
  "metrics": [
   "views",
@@ -79,8 +80,24 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 111,
+ "calls": 112,
  "reels": [
+  {
+   "id": "18502924906104415",
+   "permalink": "https://www.instagram.com/reel/Dg093aMSD8F/",
+   "timestamp": "2026-12-12T00:00:51+0000",
+   "caption": "Same crinkle cut fries, a different fryer oil depending on the country.",
+   "views": 159,
+   "reach": 120,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 7173,
+   "ig_reels_video_view_total_time": 846489,
+   "reels_skip_rate": 53.4
+  },
   {
    "id": "18507344737097851",
    "permalink": "https://www.instagram.com/reel/DgyZFiDOXZ0/",
@@ -166,16 +183,16 @@
    "permalink": "https://www.instagram.com/reel/DglhGe0SJPf/",
    "timestamp": "2026-12-06T00:00:54+0000",
    "caption": "Applebee's lists the fryer oil in its fries: liquid and hydrogenated soybean oil",
-   "views": 2204,
+   "views": 2205,
    "reach": 1541,
    "likes": 6,
    "comments": 0,
    "shares": 0,
    "saved": 1,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 8996,
-   "ig_reels_video_view_total_time": 13890356,
-   "reels_skip_rate": 34.9
+   "ig_reels_avg_watch_time": 8991,
+   "ig_reels_video_view_total_time": 13891282,
+   "reels_skip_rate": 35
   },
   {
    "id": "18428924281152410",
@@ -4542,7 +4559,7 @@
     "views": 870,
     "reach": 623,
     "accounts_engaged": 4,
-    "total_interactions": 3,
+    "total_interactions": 4,
     "likes": 3,
     "comments": 0,
     "shares": 0,
@@ -4554,13 +4571,13 @@
     "profile_links_taps": 0,
     "reach_followers": 5,
     "reach_non_followers": 617,
-    "read": "2026-12-11"
+    "read": "2026-12-12"
    },
    "2026-12-05": {
     "views": 1368,
     "reach": 969,
     "accounts_engaged": 7,
-    "total_interactions": 5,
+    "total_interactions": 7,
     "likes": 5,
     "comments": 0,
     "shares": 0,
@@ -4572,13 +4589,13 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 964,
-    "read": "2026-12-11"
+    "read": "2026-12-12"
    },
    "2026-12-06": {
     "views": 1905,
     "reach": 1364,
     "accounts_engaged": 10,
-    "total_interactions": 8,
+    "total_interactions": 10,
     "likes": 6,
     "comments": 0,
     "shares": 0,
@@ -4590,7 +4607,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 1362,
-    "read": "2026-12-11"
+    "read": "2026-12-12"
    },
    "2026-12-07": {
     "views": 349,
@@ -4608,13 +4625,13 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 267,
-    "read": "2026-12-11"
+    "read": "2026-12-12"
    },
    "2026-12-08": {
     "views": 1828,
     "reach": 1357,
     "accounts_engaged": 12,
-    "total_interactions": 11,
+    "total_interactions": 12,
     "likes": 11,
     "comments": 0,
     "shares": 0,
@@ -4626,7 +4643,7 @@
     "profile_links_taps": 0,
     "reach_followers": 6,
     "reach_non_followers": 1349,
-    "read": "2026-12-11"
+    "read": "2026-12-12"
    },
    "2026-12-09": {
     "views": 177,
@@ -4644,7 +4661,25 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 133,
-    "read": "2026-12-11"
+    "read": "2026-12-12"
+   },
+   "2026-12-10": {
+    "views": 145,
+    "reach": 122,
+    "accounts_engaged": 0,
+    "total_interactions": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 1,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 2,
+    "reach_non_followers": 120,
+    "read": "2026-12-12"
    }
   }
  }
