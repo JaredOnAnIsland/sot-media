@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12 04:28 UTC",
- "updated_epoch": 1797049733,
+ "updated": "2026-12-13 03:15 UTC",
+ "updated_epoch": 1797131753,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 25,
   "follows_count": 10,
-  "media_count": 82
+  "media_count": 83
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -59,7 +59,8 @@
   "2026-12-08": 25,
   "2026-12-10": 25,
   "2026-12-11": 25,
-  "2026-12-12": 25
+  "2026-12-12": 25,
+  "2026-12-13": 25
  },
  "metrics": [
   "views",
@@ -80,39 +81,55 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 112,
+ "calls": 113,
  "reels": [
+  {
+   "id": "18124160195325752",
+   "permalink": "https://www.instagram.com/reel/Dg3ivdmhD16/",
+   "timestamp": "2026-12-13T00:01:37+0000",
+   "caption": "Raising Cane's fries everything in a blend of soybean and canola oil.",
+   "views": 153,
+   "reach": 114,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 7699,
+   "ig_reels_video_view_total_time": 869994,
+   "reels_skip_rate": 34.8
+  },
   {
    "id": "18502924906104415",
    "permalink": "https://www.instagram.com/reel/Dg093aMSD8F/",
    "timestamp": "2026-12-12T00:00:51+0000",
    "caption": "Same crinkle cut fries, a different fryer oil depending on the country.",
-   "views": 159,
-   "reach": 120,
+   "views": 163,
+   "reach": 123,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7173,
-   "ig_reels_video_view_total_time": 846489,
-   "reels_skip_rate": 53.4
+   "ig_reels_avg_watch_time": 7135,
+   "ig_reels_video_view_total_time": 863448,
+   "reels_skip_rate": 53.7
   },
   {
    "id": "18507344737097851",
    "permalink": "https://www.instagram.com/reel/DgyZFiDOXZ0/",
    "timestamp": "2026-12-11T00:01:00+0000",
    "caption": "Burger King's fryer oil depends on the country you order in.",
-   "views": 138,
-   "reach": 117,
-   "likes": 0,
+   "views": 141,
+   "reach": 119,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8308,
-   "ig_reels_video_view_total_time": 947210,
-   "reels_skip_rate": 36
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 8372,
+   "ig_reels_video_view_total_time": 971204,
+   "reels_skip_rate": 36.2
   },
   {
    "id": "18115203425335666",
@@ -4589,7 +4606,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 964,
-    "read": "2026-12-12"
+    "read": "2026-12-13"
    },
    "2026-12-06": {
     "views": 1905,
@@ -4607,7 +4624,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 1362,
-    "read": "2026-12-12"
+    "read": "2026-12-13"
    },
    "2026-12-07": {
     "views": 349,
@@ -4625,7 +4642,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 267,
-    "read": "2026-12-12"
+    "read": "2026-12-13"
    },
    "2026-12-08": {
     "views": 1828,
@@ -4643,7 +4660,7 @@
     "profile_links_taps": 0,
     "reach_followers": 6,
     "reach_non_followers": 1349,
-    "read": "2026-12-12"
+    "read": "2026-12-13"
    },
    "2026-12-09": {
     "views": 177,
@@ -4661,7 +4678,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 133,
-    "read": "2026-12-12"
+    "read": "2026-12-13"
    },
    "2026-12-10": {
     "views": 145,
@@ -4679,7 +4696,25 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 120,
-    "read": "2026-12-12"
+    "read": "2026-12-13"
+   },
+   "2026-12-11": {
+    "views": 162,
+    "reach": 122,
+    "accounts_engaged": 1,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 0,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 2,
+    "reach_non_followers": 120,
+    "read": "2026-12-13"
    }
   }
  }
