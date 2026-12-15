@@ -506,12 +506,14 @@
   "at": "2026-12-14 18:00",
   "at_epoch": 1797292800,
   "caption": "Papa John's pizza sauce lists sunflower oil right after the tomatoes. The extra virgin olive oil comes after the sugar, salt, garlic and spices.\n\nFrom Papa John's own ingredients page: \"Original/Pizza Sauce: Fresh vine-ripened tomatoes (...), sunflower oil, sugar, salt, garlic, spices, extra virgin olive oil, citric acid.\" The Original Crust lists soybean oil, and the Ranch Sauce starts with soybean oil.\n\nSource: papajohns.com ingredients page, read October 20, 2026.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#papajohns #seedoils #pizza #sunfloweroil",
-  "status": "posting",
+  "status": "done",
   "label": "SOT PJ1 - papa john's pizza sauce has sunflower oil before olive oil.mp4",
   "thumb_ms": 0,
   "share_to_feed": true,
   "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-PJ1---papa-john-s-pizza-sauce-has-sunflower-oil-before-olive-oil.mp4",
-  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-PJ1.jpg"
+  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-PJ1.jpg",
+  "result": "https://www.instagram.com/reel/Dg8sP4cxgne/",
+  "posted_epoch": 1797292865
  },
  {
   "id": "20261020182219",
