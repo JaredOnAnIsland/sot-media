@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14 02:38 UTC",
- "updated_epoch": 1797215907,
+ "updated": "2026-12-15 08:54 UTC",
+ "updated_epoch": 1797324896,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 26,
   "follows_count": 10,
-  "media_count": 84
+  "media_count": 85
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -61,7 +61,8 @@
   "2026-12-11": 25,
   "2026-12-12": 25,
   "2026-12-13": 25,
-  "2026-12-14": 26
+  "2026-12-14": 26,
+  "2026-12-15": 26
  },
  "metrics": [
   "views",
@@ -82,39 +83,55 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 114,
+ "calls": 115,
  "reels": [
+  {
+   "id": "18112735433206548",
+   "permalink": "https://www.instagram.com/reel/Dg8sP4cxgne/",
+   "timestamp": "2026-12-15T00:00:58+0000",
+   "caption": "Papa John's pizza sauce lists sunflower oil right after the tomatoes. The extra ",
+   "views": 160,
+   "reach": 117,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6764,
+   "ig_reels_video_view_total_time": 777907,
+   "reels_skip_rate": 52.6
+  },
   {
    "id": "18435272503148302",
    "permalink": "https://www.instagram.com/reel/Dg6Hd-ZuBKD/",
    "timestamp": "2026-12-14T00:00:59+0000",
    "caption": "Five chains that fry in beef tallow, in their own words.",
-   "views": 161,
-   "reach": 131,
-   "likes": 1,
+   "views": 537,
+   "reach": 433,
+   "likes": 6,
    "comments": 0,
-   "shares": 0,
+   "shares": 1,
    "saved": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 7211,
-   "ig_reels_video_view_total_time": 944724,
-   "reels_skip_rate": 54.2
+   "total_interactions": 7,
+   "ig_reels_avg_watch_time": 8711,
+   "ig_reels_video_view_total_time": 3789508,
+   "reels_skip_rate": 45.8
   },
   {
    "id": "18124160195325752",
    "permalink": "https://www.instagram.com/reel/Dg3ivdmhD16/",
    "timestamp": "2026-12-13T00:01:37+0000",
    "caption": "Raising Cane's fries everything in a blend of soybean and canola oil.",
-   "views": 226,
-   "reach": 172,
+   "views": 229,
+   "reach": 174,
    "likes": 5,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 7456,
-   "ig_reels_video_view_total_time": 1282538,
-   "reels_skip_rate": 34.5
+   "ig_reels_avg_watch_time": 7404,
+   "ig_reels_video_view_total_time": 1295854,
+   "reels_skip_rate": 33.9
   },
   {
    "id": "18502924906104415",
@@ -649,16 +666,16 @@
    "permalink": "https://www.instagram.com/reel/Dff_t9wiPu7/",
    "timestamp": "2026-11-09T00:01:41+0000",
    "caption": "Olive Garden fries in soy oil, and Olive Garden says so itself.",
-   "views": 1809,
+   "views": 1812,
    "reach": 1264,
    "likes": 14,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 16,
-   "ig_reels_avg_watch_time": 9300,
-   "ig_reels_video_view_total_time": 11978826,
-   "reels_skip_rate": 28.7
+   "ig_reels_avg_watch_time": 9294,
+   "ig_reels_video_view_total_time": 11980923,
+   "reels_skip_rate": 28.8
   },
   {
    "id": "17995344756028171",
@@ -4677,7 +4694,7 @@
     "profile_links_taps": 0,
     "reach_followers": 6,
     "reach_non_followers": 1349,
-    "read": "2026-12-14"
+    "read": "2026-12-15"
    },
    "2026-12-09": {
     "views": 177,
@@ -4695,7 +4712,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 133,
-    "read": "2026-12-14"
+    "read": "2026-12-15"
    },
    "2026-12-10": {
     "views": 145,
@@ -4713,7 +4730,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 120,
-    "read": "2026-12-14"
+    "read": "2026-12-15"
    },
    "2026-12-11": {
     "views": 162,
@@ -4731,7 +4748,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 120,
-    "read": "2026-12-14"
+    "read": "2026-12-15"
    },
    "2026-12-12": {
     "views": 189,
@@ -4749,7 +4766,43 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 143,
-    "read": "2026-12-14"
+    "read": "2026-12-15"
+   },
+   "2026-12-13": {
+    "views": 211,
+    "reach": 174,
+    "accounts_engaged": 2,
+    "total_interactions": 2,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 2,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 2,
+    "reach_non_followers": 172,
+    "read": "2026-12-15"
+   },
+   "2026-12-14": {
+    "views": 526,
+    "reach": 409,
+    "accounts_engaged": 6,
+    "total_interactions": 6,
+    "likes": 5,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 0,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 2,
+    "reach_non_followers": 407,
+    "read": "2026-12-15"
    }
   }
  }
