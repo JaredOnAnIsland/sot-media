@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15 08:54 UTC",
- "updated_epoch": 1797324896,
+ "updated": "2026-12-16 05:12 UTC",
+ "updated_epoch": 1797397960,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 26,
   "follows_count": 10,
-  "media_count": 85
+  "media_count": 86
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -62,7 +62,8 @@
   "2026-12-12": 25,
   "2026-12-13": 25,
   "2026-12-14": 26,
-  "2026-12-15": 26
+  "2026-12-15": 26,
+  "2026-12-16": 26
  },
  "metrics": [
   "views",
@@ -83,23 +84,39 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 115,
+ "calls": 116,
  "reels": [
   {
-   "id": "18112735433206548",
-   "permalink": "https://www.instagram.com/reel/Dg8sP4cxgne/",
-   "timestamp": "2026-12-15T00:00:58+0000",
-   "caption": "Papa John's pizza sauce lists sunflower oil right after the tomatoes. The extra ",
-   "views": 160,
-   "reach": 117,
+   "id": "18149049445590554",
+   "permalink": "https://www.instagram.com/reel/Dg_RDgnTzm1/",
+   "timestamp": "2026-12-16T00:00:57+0000",
+   "caption": "Dairy Queen's fryer runs on a soybean oil blend.",
+   "views": 148,
+   "reach": 116,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6764,
-   "ig_reels_video_view_total_time": 777907,
-   "reels_skip_rate": 52.6
+   "ig_reels_avg_watch_time": 6309,
+   "ig_reels_video_view_total_time": 738178,
+   "reels_skip_rate": 43.6
+  },
+  {
+   "id": "18112735433206548",
+   "permalink": "https://www.instagram.com/reel/Dg8sP4cxgne/",
+   "timestamp": "2026-12-15T00:00:58+0000",
+   "caption": "Papa John's pizza sauce lists sunflower oil right after the tomatoes. The extra ",
+   "views": 181,
+   "reach": 134,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6672,
+   "ig_reels_video_view_total_time": 880828,
+   "reels_skip_rate": 52.3
   },
   {
    "id": "18435272503148302",
@@ -107,7 +124,7 @@
    "timestamp": "2026-12-14T00:00:59+0000",
    "caption": "Five chains that fry in beef tallow, in their own words.",
    "views": 537,
-   "reach": 433,
+   "reach": 434,
    "likes": 6,
    "comments": 0,
    "shares": 1,
@@ -234,15 +251,15 @@
    "permalink": "https://www.instagram.com/reel/DglhGe0SJPf/",
    "timestamp": "2026-12-06T00:00:54+0000",
    "caption": "Applebee's lists the fryer oil in its fries: liquid and hydrogenated soybean oil",
-   "views": 2205,
+   "views": 2207,
    "reach": 1541,
    "likes": 6,
    "comments": 0,
    "shares": 0,
    "saved": 1,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 8991,
-   "ig_reels_video_view_total_time": 13891282,
+   "ig_reels_avg_watch_time": 9001,
+   "ig_reels_video_view_total_time": 13916787,
    "reels_skip_rate": 35
   },
   {
@@ -826,15 +843,15 @@
    "permalink": "https://www.instagram.com/reel/DfGIz1ekzOO/",
    "timestamp": "2026-10-29T23:00:47+0000",
    "caption": "In-N-Out's fries are cooked in 100% sunflower oil, and sunflower oil is a seed o",
-   "views": 2140,
+   "views": 2142,
    "reach": 1483,
    "likes": 10,
    "comments": 2,
    "shares": 0,
    "saved": 0,
    "total_interactions": 14,
-   "ig_reels_avg_watch_time": 8581,
-   "ig_reels_video_view_total_time": 12683989,
+   "ig_reels_avg_watch_time": 8586,
+   "ig_reels_video_view_total_time": 12699263,
    "reels_skip_rate": 42.2
   },
   {
@@ -4694,7 +4711,7 @@
     "profile_links_taps": 0,
     "reach_followers": 6,
     "reach_non_followers": 1349,
-    "read": "2026-12-15"
+    "read": "2026-12-16"
    },
    "2026-12-09": {
     "views": 177,
@@ -4712,7 +4729,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 133,
-    "read": "2026-12-15"
+    "read": "2026-12-16"
    },
    "2026-12-10": {
     "views": 145,
@@ -4730,7 +4747,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 120,
-    "read": "2026-12-15"
+    "read": "2026-12-16"
    },
    "2026-12-11": {
     "views": 162,
@@ -4748,7 +4765,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 120,
-    "read": "2026-12-15"
+    "read": "2026-12-16"
    },
    "2026-12-12": {
     "views": 189,
@@ -4766,7 +4783,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 143,
-    "read": "2026-12-15"
+    "read": "2026-12-16"
    },
    "2026-12-13": {
     "views": 211,
@@ -4784,7 +4801,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 172,
-    "read": "2026-12-15"
+    "read": "2026-12-16"
    },
    "2026-12-14": {
     "views": 526,
@@ -4802,7 +4819,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 407,
-    "read": "2026-12-15"
+    "read": "2026-12-16"
    }
   }
  }
