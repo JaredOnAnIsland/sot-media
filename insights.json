@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 05:12 UTC",
- "updated_epoch": 1797397960,
+ "updated": "2026-12-16 20:24 UTC",
+ "updated_epoch": 1797452691,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
@@ -91,16 +91,16 @@
    "permalink": "https://www.instagram.com/reel/Dg_RDgnTzm1/",
    "timestamp": "2026-12-16T00:00:57+0000",
    "caption": "Dairy Queen's fryer runs on a soybean oil blend.",
-   "views": 148,
-   "reach": 116,
+   "views": 191,
+   "reach": 142,
    "likes": 0,
    "comments": 0,
-   "shares": 0,
+   "shares": 1,
    "saved": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6309,
-   "ig_reels_video_view_total_time": 738178,
-   "reels_skip_rate": 43.6
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6469,
+   "ig_reels_video_view_total_time": 938070,
+   "reels_skip_rate": 42.2
   },
   {
    "id": "18112735433206548",
@@ -4819,6 +4819,24 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 407,
+    "read": "2026-12-16"
+   },
+   "2026-12-15": {
+    "views": 179,
+    "reach": 138,
+    "accounts_engaged": 2,
+    "total_interactions": 2,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 1,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 3,
+    "reach_non_followers": 135,
     "read": "2026-12-16"
    }
   }
