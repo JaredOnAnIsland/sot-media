@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 20:24 UTC",
- "updated_epoch": 1797452691,
+ "updated": "2026-12-17 17:19 UTC",
+ "updated_epoch": 1797527972,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
@@ -63,7 +63,8 @@
   "2026-12-13": 25,
   "2026-12-14": 26,
   "2026-12-15": 26,
-  "2026-12-16": 26
+  "2026-12-16": 26,
+  "2026-12-17": 26
  },
  "metrics": [
   "views",
@@ -91,16 +92,16 @@
    "permalink": "https://www.instagram.com/reel/Dg_RDgnTzm1/",
    "timestamp": "2026-12-16T00:00:57+0000",
    "caption": "Dairy Queen's fryer runs on a soybean oil blend.",
-   "views": 191,
-   "reach": 142,
+   "views": 194,
+   "reach": 147,
    "likes": 0,
    "comments": 0,
    "shares": 1,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6469,
-   "ig_reels_video_view_total_time": 938070,
-   "reels_skip_rate": 42.2
+   "ig_reels_avg_watch_time": 6612,
+   "ig_reels_video_view_total_time": 985287,
+   "reels_skip_rate": 42.3
   },
   {
    "id": "18112735433206548",
@@ -123,7 +124,7 @@
    "permalink": "https://www.instagram.com/reel/Dg6Hd-ZuBKD/",
    "timestamp": "2026-12-14T00:00:59+0000",
    "caption": "Five chains that fry in beef tallow, in their own words.",
-   "views": 537,
+   "views": 538,
    "reach": 434,
    "likes": 6,
    "comments": 0,
@@ -132,23 +133,23 @@
    "total_interactions": 7,
    "ig_reels_avg_watch_time": 8711,
    "ig_reels_video_view_total_time": 3789508,
-   "reels_skip_rate": 45.8
+   "reels_skip_rate": 45.7
   },
   {
    "id": "18124160195325752",
    "permalink": "https://www.instagram.com/reel/Dg3ivdmhD16/",
    "timestamp": "2026-12-13T00:01:37+0000",
    "caption": "Raising Cane's fries everything in a blend of soybean and canola oil.",
-   "views": 229,
-   "reach": 174,
+   "views": 231,
+   "reach": 175,
    "likes": 5,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 7404,
-   "ig_reels_video_view_total_time": 1295854,
-   "reels_skip_rate": 33.9
+   "ig_reels_avg_watch_time": 7379,
+   "ig_reels_video_view_total_time": 1298738,
+   "reels_skip_rate": 34.3
   },
   {
    "id": "18502924906104415",
@@ -171,16 +172,16 @@
    "permalink": "https://www.instagram.com/reel/DgyZFiDOXZ0/",
    "timestamp": "2026-12-11T00:01:00+0000",
    "caption": "Burger King's fryer oil depends on the country you order in.",
-   "views": 142,
-   "reach": 120,
+   "views": 144,
+   "reach": 121,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 8318,
-   "ig_reels_video_view_total_time": 973261,
-   "reels_skip_rate": 36.8
+   "ig_reels_avg_watch_time": 8280,
+   "ig_reels_video_view_total_time": 977054,
+   "reels_skip_rate": 36.4
   },
   {
    "id": "18115203425335666",
@@ -315,16 +316,16 @@
    "permalink": "https://www.instagram.com/reel/DgbN6aeBm55/",
    "timestamp": "2026-12-02T00:00:49+0000",
    "caption": "Chili's fried items are prepared in 100% soybean oil.",
-   "views": 1923,
+   "views": 1924,
    "reach": 1353,
    "likes": 12,
    "comments": 0,
    "shares": 7,
    "saved": 0,
    "total_interactions": 20,
-   "ig_reels_avg_watch_time": 9260,
-   "ig_reels_video_view_total_time": 12668036,
-   "reels_skip_rate": 38.3
+   "ig_reels_avg_watch_time": 9254,
+   "ig_reels_video_view_total_time": 12669989,
+   "reels_skip_rate": 38.4
   },
   {
    "id": "18479862034186956",
@@ -4747,7 +4748,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 120,
-    "read": "2026-12-16"
+    "read": "2026-12-17"
    },
    "2026-12-11": {
     "views": 162,
@@ -4765,7 +4766,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 120,
-    "read": "2026-12-16"
+    "read": "2026-12-17"
    },
    "2026-12-12": {
     "views": 189,
@@ -4783,7 +4784,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 143,
-    "read": "2026-12-16"
+    "read": "2026-12-17"
    },
    "2026-12-13": {
     "views": 211,
@@ -4801,7 +4802,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 172,
-    "read": "2026-12-16"
+    "read": "2026-12-17"
    },
    "2026-12-14": {
     "views": 526,
@@ -4819,7 +4820,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 407,
-    "read": "2026-12-16"
+    "read": "2026-12-17"
    },
    "2026-12-15": {
     "views": 179,
@@ -4837,7 +4838,25 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 135,
-    "read": "2026-12-16"
+    "read": "2026-12-17"
+   },
+   "2026-12-16": {
+    "views": 41,
+    "reach": 28,
+    "accounts_engaged": 0,
+    "total_interactions": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 0,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 0,
+    "reach_non_followers": 28,
+    "read": "2026-12-17"
    }
   }
  }
