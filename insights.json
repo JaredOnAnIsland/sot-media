@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17 17:19 UTC",
- "updated_epoch": 1797527972,
+ "updated": "2026-12-18 16:54 UTC",
+ "updated_epoch": 1797612873,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 26,
   "follows_count": 10,
-  "media_count": 86
+  "media_count": 87
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -64,7 +64,8 @@
   "2026-12-14": 26,
   "2026-12-15": 26,
   "2026-12-16": 26,
-  "2026-12-17": 26
+  "2026-12-17": 26,
+  "2026-12-18": 26
  },
  "metrics": [
   "views",
@@ -85,8 +86,24 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 116,
+ "calls": 117,
  "reels": [
+  {
+   "id": "18033164975871208",
+   "permalink": "https://www.instagram.com/reel/DhEaonUzll3/",
+   "timestamp": "2026-12-18T00:01:01+0000",
+   "caption": "Dunkin' hash browns can be made with any of five seed oils.",
+   "views": 47,
+   "reach": 148,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6979,
+   "ig_reels_video_view_total_time": 244265,
+   "reels_skip_rate": 45.7
+  },
   {
    "id": "18149049445590554",
    "permalink": "https://www.instagram.com/reel/Dg_RDgnTzm1/",
@@ -125,14 +142,14 @@
    "timestamp": "2026-12-14T00:00:59+0000",
    "caption": "Five chains that fry in beef tallow, in their own words.",
    "views": 538,
-   "reach": 434,
+   "reach": 435,
    "likes": 6,
    "comments": 0,
    "shares": 1,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 8711,
-   "ig_reels_video_view_total_time": 3789508,
+   "ig_reels_avg_watch_time": 8698,
+   "ig_reels_video_view_total_time": 3792735,
    "reels_skip_rate": 45.7
   },
   {
@@ -876,15 +893,15 @@
    "permalink": "https://www.instagram.com/reel/DfA_NzpkZuj/",
    "timestamp": "2026-10-27T23:01:04+0000",
    "caption": "Buffalo Wild Wings fries its wings in beef tallow. The ranch and the blue cheese",
-   "views": 2105,
-   "reach": 1464,
+   "views": 2106,
+   "reach": 1465,
    "likes": 21,
    "comments": 0,
    "shares": 0,
    "saved": 1,
    "total_interactions": 24,
-   "ig_reels_avg_watch_time": 9191,
-   "ig_reels_video_view_total_time": 13291589,
+   "ig_reels_avg_watch_time": 9186,
+   "ig_reels_video_view_total_time": 13293390,
    "reels_skip_rate": 34.7
   },
   {
@@ -4766,7 +4783,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 120,
-    "read": "2026-12-17"
+    "read": "2026-12-18"
    },
    "2026-12-12": {
     "views": 189,
@@ -4784,7 +4801,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 143,
-    "read": "2026-12-17"
+    "read": "2026-12-18"
    },
    "2026-12-13": {
     "views": 211,
@@ -4802,7 +4819,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 172,
-    "read": "2026-12-17"
+    "read": "2026-12-18"
    },
    "2026-12-14": {
     "views": 526,
@@ -4820,7 +4837,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 407,
-    "read": "2026-12-17"
+    "read": "2026-12-18"
    },
    "2026-12-15": {
     "views": 179,
@@ -4838,7 +4855,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 135,
-    "read": "2026-12-17"
+    "read": "2026-12-18"
    },
    "2026-12-16": {
     "views": 41,
@@ -4856,7 +4873,25 @@
     "profile_links_taps": 0,
     "reach_followers": 0,
     "reach_non_followers": 28,
-    "read": "2026-12-17"
+    "read": "2026-12-18"
+   },
+   "2026-12-17": {
+    "views": 33,
+    "reach": 137,
+    "accounts_engaged": 0,
+    "total_interactions": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 0,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 4,
+    "reach_non_followers": 133,
+    "read": "2026-12-18"
    }
   }
  }
