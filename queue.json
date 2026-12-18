@@ -575,12 +575,14 @@
   "at": "2026-12-17 18:00",
   "at_epoch": 1797552000,
   "caption": "Dunkin' hash browns can be made with any of five seed oils.\n\nFrom Dunkin's own Allergen and Ingredient Guide (last updated 06-10-2026): \"Hashbrowns: Potatoes, Vegetable Oil (Contains one or more of the following: Canola Oil, Soybean Oil, Cottonseed Oil, Sunflower Oil, Corn Oil)...\"\n\nSource: Dunkin' allergen and ingredient guide at dunkindonuts.com, read October 20, 2026.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#dunkin #seedoils #hashbrowns #breakfast",
-  "status": "posting",
+  "status": "done",
   "label": "SOT DD1 - dunkin' hash browns can have any of five seed oils.mp4",
   "thumb_ms": 0,
   "share_to_feed": true,
   "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-DD1---dunkin-hash-browns-can-have-any-of-five-seed-oils.mp4",
-  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-DD1.jpg"
+  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-DD1.jpg",
+  "result": "https://www.instagram.com/reel/DhEaonUzll3/",
+  "posted_epoch": 1797552070
  },
  {
   "id": "20261020182303",
