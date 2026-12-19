@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18 16:54 UTC",
- "updated_epoch": 1797612873,
+ "updated": "2026-12-19 16:01 UTC",
+ "updated_epoch": 1797696104,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 26,
   "follows_count": 10,
-  "media_count": 87
+  "media_count": 88
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -65,7 +65,8 @@
   "2026-12-15": 26,
   "2026-12-16": 26,
   "2026-12-17": 26,
-  "2026-12-18": 26
+  "2026-12-18": 26,
+  "2026-12-19": 26
  },
  "metrics": [
   "views",
@@ -86,23 +87,39 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 117,
+ "calls": 118,
  "reels": [
+  {
+   "id": "18079969724772210",
+   "permalink": "https://www.instagram.com/reel/DhG_bbMBaNt/",
+   "timestamp": "2026-12-19T00:00:51+0000",
+   "caption": "Sweetgreen cooks its proteins and veggies in avocado oil and olive oil. Six of i",
+   "views": 236,
+   "reach": 177,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 7496,
+   "ig_reels_video_view_total_time": 1326899,
+   "reels_skip_rate": 49.4
+  },
   {
    "id": "18033164975871208",
    "permalink": "https://www.instagram.com/reel/DhEaonUzll3/",
    "timestamp": "2026-12-18T00:01:01+0000",
    "caption": "Dunkin' hash browns can be made with any of five seed oils.",
-   "views": 47,
-   "reach": 148,
+   "views": 50,
+   "reach": 151,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6979,
-   "ig_reels_video_view_total_time": 244265,
-   "reels_skip_rate": 45.7
+   "ig_reels_avg_watch_time": 6518,
+   "ig_reels_video_view_total_time": 247717,
+   "reels_skip_rate": 50
   },
   {
    "id": "18149049445590554",
@@ -142,7 +159,7 @@
    "timestamp": "2026-12-14T00:00:59+0000",
    "caption": "Five chains that fry in beef tallow, in their own words.",
    "views": 538,
-   "reach": 435,
+   "reach": 436,
    "likes": 6,
    "comments": 0,
    "shares": 1,
@@ -4801,7 +4818,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 143,
-    "read": "2026-12-18"
+    "read": "2026-12-19"
    },
    "2026-12-13": {
     "views": 211,
@@ -4819,7 +4836,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 172,
-    "read": "2026-12-18"
+    "read": "2026-12-19"
    },
    "2026-12-14": {
     "views": 526,
@@ -4837,7 +4854,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 407,
-    "read": "2026-12-18"
+    "read": "2026-12-19"
    },
    "2026-12-15": {
     "views": 179,
@@ -4855,7 +4872,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 135,
-    "read": "2026-12-18"
+    "read": "2026-12-19"
    },
    "2026-12-16": {
     "views": 41,
@@ -4873,7 +4890,7 @@
     "profile_links_taps": 0,
     "reach_followers": 0,
     "reach_non_followers": 28,
-    "read": "2026-12-18"
+    "read": "2026-12-19"
    },
    "2026-12-17": {
     "views": 33,
@@ -4891,7 +4908,25 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 133,
-    "read": "2026-12-18"
+    "read": "2026-12-19"
+   },
+   "2026-12-18": {
+    "views": 194,
+    "reach": 155,
+    "accounts_engaged": 2,
+    "total_interactions": 2,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 1,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 3,
+    "reach_non_followers": 152,
+    "read": "2026-12-19"
    }
   }
  }
