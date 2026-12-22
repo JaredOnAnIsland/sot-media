@@ -1181,5 +1181,17 @@
   "share_to_feed": true,
   "video_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/SOT-FC1---food-court-forecast.mp4",
   "cover_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/cover-FC1.jpg"
+ },
+ {
+  "id": "20261221204705",
+  "at": "2027-01-11 18:00",
+  "at_epoch": 1799712000,
+  "caption": "Crunchwrap Supreme and Nacho Fries: about 11.8 g. Burrito Supreme and Cheesy Fiesta Potatoes: about 5.8 g.\n\nGrams are polyunsaturated fat, the kind seed oils are rich in. These are Taco Bell's own numbers. Some of it comes from the beef and cheese.\n\nWhat's your usual Taco Bell order?\n\nSource: Taco Bell US nutrition, our copy from August 2026.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\nPhoto (Wikimedia Commons): Harrison Keely, CC BY 4.0.\n\n#tacobell #crunchwrapsupreme #fastfood #seedoils",
+  "status": "pending",
+  "label": "SOT HF3 - same taco bell half the seed oil.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-HF3---same-taco-bell-half-the-seed-oil.mp4",
+  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-HF3.jpg"
  }
 ]
