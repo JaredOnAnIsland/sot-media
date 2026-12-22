@@ -1097,5 +1097,29 @@
   "share_to_feed": true,
   "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-MX1---mcdonald-s-fries-on-christmas-day.mp4",
   "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-MX1.jpg"
+ },
+ {
+  "id": "20261221181657",
+  "at": "2027-01-04 18:00",
+  "at_epoch": 1799107200,
+  "caption": "Cinemark's concession guide lists two toppings for popcorn: Butter Topping and Butter Flavored Topping.\n\nOn its allergen chart, Butter Topping is marked for milk and soy. Butter Flavored Topping is marked for soy only. The chart does not say what oil is in either one.\n\nPer serving in the same guide: Butter Topping 130 calories, 14 g fat, 9 g saturated. Butter Flavored Topping 130 calories, 14 g fat, 2 g saturated. Not every theater carries every item, so ask which one is in the pump.\n\nSource: Cinemark concession guide on cinemark.com, file dated July 8, 2026, read December 21, 2026.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#cinemark #popcorn #movietheater #seedoils",
+  "status": "pending",
+  "label": "SOT CK1 - cinemark has two butters.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/SOT-CK1---cinemark-has-two-butters.mp4",
+  "cover_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/cover-CK1.jpg"
+ },
+ {
+  "id": "20261221181658",
+  "at": "2027-01-05 18:00",
+  "at_epoch": 1799193600,
+  "caption": "Wisconsin Statutes 97.18(4): \"The serving of colored oleomargarine or margarine at a public eating place as a substitute for table butter is prohibited unless it is ordered by the customer.\"\n\nA first offense is a fine of $100 to $500, up to 3 months in jail, or both. The law is about colored margarine standing in for table butter, the kind you spread at the table.\n\nIn February 2026 the State Assembly passed a bill to make the rule stricter (AB 664). It died in the Senate in March, so the old law still stands.\n\nSources: Wisconsin Statutes 97.18; PBS Wisconsin and The Badger Project, November 2025; AB 664 bill history. Checked December 21, 2026.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#wisconsin #butter #margarine #foodlaw",
+  "status": "pending",
+  "label": "SOT WM1 - this butter swap is illegal in wisconsin.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/SOT-WM1---this-butter-swap-is-illegal-in-wisconsin.mp4",
+  "cover_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/cover-WM1.jpg"
  }
 ]
