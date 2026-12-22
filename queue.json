@@ -1121,5 +1121,65 @@
   "share_to_feed": true,
   "video_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/SOT-WM1---this-butter-swap-is-illegal-in-wisconsin.mp4",
   "cover_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/cover-WM1.jpg"
+ },
+ {
+  "id": "20261221181708",
+  "at": "2027-01-06 18:00",
+  "at_epoch": 1799280000,
+  "caption": "Wendy's Cobb Salad with its ranch: about 20.4 g. Large fries: 12.2 g. Ten crispy nuggets, no dip: 11.5 g. Baconator: 11.2 g.\n\nGrams are polyunsaturated fat, the kind seed oils are rich in, estimated from Wendy's own nutrition numbers. Some of it comes from the meat, egg and cheese.\n\nWhich one did you pick?\n\nSource: Wendy's US menu nutrition, read December 21, 2026.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#wendys #baconator #cobbsalad #seedoils",
+  "status": "pending",
+  "label": "SOT LU1 - which one has the most seed oil.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/SOT-LU1---which-one-has-the-most-seed-oil.mp4",
+  "cover_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/cover-LU1.jpg"
+ },
+ {
+  "id": "20261221181709",
+  "at": "2027-01-07 18:00",
+  "at_epoch": 1799366400,
+  "caption": "Big Mac, medium fries and a Coke: about 20.0 g. Quarter Pounder with Cheese, apple slices and a Coke: about 3.1 g.\n\nGrams are polyunsaturated fat, the kind seed oils are rich in, estimated from McDonald's own nutrition numbers. Some of it comes from the beef and cheese. The Big Mac's sauce and the fryer do most of the work.\n\nSource: McDonald's US nutrition pages, our copies from August 2026.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#mcdonalds #bigmac #quarterpounder #seedoils",
+  "status": "pending",
+  "label": "SOT RC1 - same mcdonalds two orders.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/SOT-RC1---same-mcdonalds-two-orders.mp4",
+  "cover_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/cover-RC1.jpg"
+ },
+ {
+  "id": "20261221181710",
+  "at": "2027-01-08 18:00",
+  "at_epoch": 1799452800,
+  "caption": "Raising Cane's Box Combo: about 40.6 g. One Cane's Sauce, 1.5 oz: about 10.8 g of that.\n\nGrams are polyunsaturated fat, the kind seed oils are rich in, estimated from Raising Cane's own nutrition numbers. Some of it comes from the chicken and toast. Its guide names a soybean and canola blend in the fryer.\n\nSource: Raising Cane's nutrition guide, August 2026.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#raisingcanes #canessauce #drivethru #seedoils",
+  "status": "pending",
+  "label": "SOT DT1 - the honest drive-thru.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/SOT-DT1---the-honest-drive-thru.mp4",
+  "cover_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/cover-DT1.jpg"
+ },
+ {
+  "id": "20261221181711",
+  "at": "2027-01-09 18:00",
+  "at_epoch": 1799539200,
+  "caption": "Subway tuna footlong: about 28.8 g. Big Mac: about 11.3 g. The mayo is already mixed into the tuna.\n\nGrams are polyunsaturated fat, the kind seed oils are rich in, estimated from each chain's own nutrition numbers. Some of it comes from the fish, beef and cheese.\n\nSources: Subway US nutrition guide, October 2026 (a footlong is two 6 inch subs); McDonald's US nutrition pages, our copies from August 2026.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#subway #tunasandwich #bigmac #seedoils",
+  "status": "pending",
+  "label": "SOT AS1 - is this your sandwich.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/SOT-AS1---is-this-your-sandwich.mp4",
+  "cover_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/cover-AS1.jpg"
+ },
+ {
+  "id": "20261221181712",
+  "at": "2027-01-10 18:00",
+  "at_epoch": 1799625600,
+  "caption": "Tonight's food court: Subway 6 inch tuna 14.4 g, Wendy's large fries 12.2 g, Sbarro cheese slice 3.6 g, Auntie Anne's Original Pretzel 0.4 g.\n\nGrams are polyunsaturated fat, the kind seed oils are rich in, estimated from each chain's own nutrition numbers. Some of it comes from the fish and cheese.\n\nSources: Subway US guide, October 2026; Wendy's US menu, December 2026; Sbarro US guide; Auntie Anne's 2026 guide.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#foodcourt #subway #auntieannes #sbarro #seedoils",
+  "status": "pending",
+  "label": "SOT FC1 - food court forecast.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/SOT-FC1---food-court-forecast.mp4",
+  "cover_url": "https://raw.githubusercontent.com/JaredOnAnIsland/sot-media/media/cover-FC1.jpg"
  }
 ]
