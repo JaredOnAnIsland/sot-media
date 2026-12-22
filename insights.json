@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21 20:25 UTC",
- "updated_epoch": 1797884752,
+ "updated": "2026-12-22 18:14 UTC",
+ "updated_epoch": 1797963248,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 27,
   "follows_count": 10,
-  "media_count": 90
+  "media_count": 91
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -68,7 +68,8 @@
   "2026-12-18": 26,
   "2026-12-19": 26,
   "2026-12-20": 27,
-  "2026-12-21": 27
+  "2026-12-21": 27,
+  "2026-12-22": 27
  },
  "metrics": [
   "views",
@@ -89,39 +90,55 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 120,
+ "calls": 121,
  "reels": [
   {
-   "id": "18665558500005529",
-   "permalink": "https://www.instagram.com/reel/DhMJBd-HKHT/",
-   "timestamp": "2026-12-21T00:00:56+0000",
-   "caption": "Starbucks' Snowman Cookie has butter in it, and margarine right after the butter",
-   "views": 221,
-   "reach": 168,
+   "id": "17910230523353662",
+   "permalink": "https://www.instagram.com/reel/DhOt01ZpwRH/",
+   "timestamp": "2026-12-22T00:01:18+0000",
+   "caption": "Wendy's fries are cooked in soybean oil, plus one or more of canola, corn or cot",
+   "views": 137,
+   "reach": 108,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6648,
-   "ig_reels_video_view_total_time": 1116873,
-   "reels_skip_rate": 42.9
+   "ig_reels_avg_watch_time": 4963,
+   "ig_reels_video_view_total_time": 536083,
+   "reels_skip_rate": 60.2
+  },
+  {
+   "id": "18665558500005529",
+   "permalink": "https://www.instagram.com/reel/DhMJBd-HKHT/",
+   "timestamp": "2026-12-21T00:00:56+0000",
+   "caption": "Starbucks' Snowman Cookie has butter in it, and margarine right after the butter",
+   "views": 228,
+   "reach": 173,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6680,
+   "ig_reels_video_view_total_time": 1155802,
+   "reels_skip_rate": 42.8
   },
   {
    "id": "18103279832664267",
    "permalink": "https://www.instagram.com/reel/DhJkOV9hha7/",
    "timestamp": "2026-12-20T00:01:13+0000",
    "caption": "Jack in the Box's canola blend frying oil has soybean oil in it.",
-   "views": 580,
-   "reach": 451,
+   "views": 584,
+   "reach": 454,
    "likes": 5,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 7448,
-   "ig_reels_video_view_total_time": 3411314,
-   "reels_skip_rate": 35
+   "ig_reels_avg_watch_time": 7426,
+   "ig_reels_video_view_total_time": 3416229,
+   "reels_skip_rate": 35.3
   },
   {
    "id": "18079969724772210",
@@ -160,16 +177,16 @@
    "permalink": "https://www.instagram.com/reel/Dg_RDgnTzm1/",
    "timestamp": "2026-12-16T00:00:57+0000",
    "caption": "Dairy Queen's fryer runs on a soybean oil blend.",
-   "views": 194,
+   "views": 195,
    "reach": 147,
    "likes": 0,
    "comments": 0,
    "shares": 1,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6612,
-   "ig_reels_video_view_total_time": 985287,
-   "reels_skip_rate": 42.3
+   "ig_reels_avg_watch_time": 6584,
+   "ig_reels_video_view_total_time": 987651,
+   "reels_skip_rate": 42.7
   },
   {
    "id": "18112735433206548",
@@ -384,15 +401,15 @@
    "permalink": "https://www.instagram.com/reel/DgbN6aeBm55/",
    "timestamp": "2026-12-02T00:00:49+0000",
    "caption": "Chili's fried items are prepared in 100% soybean oil.",
-   "views": 1924,
-   "reach": 1353,
+   "views": 1925,
+   "reach": 1355,
    "likes": 12,
    "comments": 0,
    "shares": 7,
    "saved": 0,
    "total_interactions": 20,
-   "ig_reels_avg_watch_time": 9254,
-   "ig_reels_video_view_total_time": 12669989,
+   "ig_reels_avg_watch_time": 9248,
+   "ig_reels_video_view_total_time": 12670999,
    "reels_skip_rate": 38.4
   },
   {
@@ -4906,7 +4923,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 135,
-    "read": "2026-12-21"
+    "read": "2026-12-22"
    },
    "2026-12-16": {
     "views": 41,
@@ -4924,7 +4941,7 @@
     "profile_links_taps": 0,
     "reach_followers": 0,
     "reach_non_followers": 28,
-    "read": "2026-12-21"
+    "read": "2026-12-22"
    },
    "2026-12-17": {
     "views": 33,
@@ -4942,7 +4959,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 133,
-    "read": "2026-12-21"
+    "read": "2026-12-22"
    },
    "2026-12-18": {
     "views": 194,
@@ -4960,7 +4977,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 152,
-    "read": "2026-12-21"
+    "read": "2026-12-22"
    },
    "2026-12-19": {
     "views": 445,
@@ -4978,11 +4995,11 @@
     "profile_links_taps": 0,
     "reach_followers": 6,
     "reach_non_followers": 340,
-    "read": "2026-12-21"
+    "read": "2026-12-22"
    },
    "2026-12-20": {
-    "views": 391,
-    "reach": 305,
+    "views": 392,
+    "reach": 306,
     "accounts_engaged": 3,
     "total_interactions": 3,
     "likes": 3,
@@ -4995,8 +5012,26 @@
     "website_clicks": 0,
     "profile_links_taps": 0,
     "reach_followers": 3,
-    "reach_non_followers": 301,
-    "read": "2026-12-21"
+    "reach_non_followers": 302,
+    "read": "2026-12-22"
+   },
+   "2026-12-21": {
+    "views": 179,
+    "reach": 141,
+    "accounts_engaged": 1,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 1,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 2,
+    "reach_non_followers": 139,
+    "read": "2026-12-22"
    }
   }
  }
