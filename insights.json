@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22 18:14 UTC",
- "updated_epoch": 1797963248,
+ "updated": "2026-12-23 18:11 UTC",
+ "updated_epoch": 1798049474,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
-  "followers_count": 27,
+  "followers_count": 28,
   "follows_count": 10,
-  "media_count": 91
+  "media_count": 92
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -69,7 +69,8 @@
   "2026-12-19": 26,
   "2026-12-20": 27,
   "2026-12-21": 27,
-  "2026-12-22": 27
+  "2026-12-22": 27,
+  "2026-12-23": 28
  },
  "metrics": [
   "views",
@@ -90,8 +91,24 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 121,
+ "calls": 122,
  "reels": [
+  {
+   "id": "18140320036706686",
+   "permalink": "https://www.instagram.com/reel/DhRSpkAw7AL/",
+   "timestamp": "2026-12-23T00:01:20+0000",
+   "caption": "Boston Market is selling Holiday Catering and Heat & Serve meals, and its websit",
+   "views": 133,
+   "reach": 101,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5251,
+   "ig_reels_video_view_total_time": 535605,
+   "reels_skip_rate": 66
+  },
   {
    "id": "17910230523353662",
    "permalink": "https://www.instagram.com/reel/DhOt01ZpwRH/",
@@ -104,8 +121,8 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4963,
-   "ig_reels_video_view_total_time": 536083,
+   "ig_reels_avg_watch_time": 5034,
+   "ig_reels_video_view_total_time": 543699,
    "reels_skip_rate": 60.2
   },
   {
@@ -113,16 +130,16 @@
    "permalink": "https://www.instagram.com/reel/DhMJBd-HKHT/",
    "timestamp": "2026-12-21T00:00:56+0000",
    "caption": "Starbucks' Snowman Cookie has butter in it, and margarine right after the butter",
-   "views": 228,
-   "reach": 173,
+   "views": 229,
+   "reach": 175,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6680,
-   "ig_reels_video_view_total_time": 1155802,
-   "reels_skip_rate": 42.8
+   "ig_reels_avg_watch_time": 6648,
+   "ig_reels_video_view_total_time": 1156877,
+   "reels_skip_rate": 43.1
   },
   {
    "id": "18103279832664267",
@@ -161,16 +178,16 @@
    "permalink": "https://www.instagram.com/reel/DhEaonUzll3/",
    "timestamp": "2026-12-18T00:01:01+0000",
    "caption": "Dunkin' hash browns can be made with any of five seed oils.",
-   "views": 51,
-   "reach": 152,
+   "views": 52,
+   "reach": 153,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6477,
-   "ig_reels_video_view_total_time": 252619,
-   "reels_skip_rate": 48.7
+   "ig_reels_avg_watch_time": 6332,
+   "ig_reels_video_view_total_time": 253286,
+   "reels_skip_rate": 50
   },
   {
    "id": "18149049445590554",
@@ -1025,16 +1042,16 @@
    "permalink": "https://www.instagram.com/reel/De2sCwQDM_5/",
    "timestamp": "2026-10-23T23:00:50+0000",
    "caption": "Popeyes fries its chicken in beef tallow, and it says so on its own ingredient s",
-   "views": 1558,
-   "reach": 1194,
+   "views": 1559,
+   "reach": 1195,
    "likes": 10,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 11,
-   "ig_reels_avg_watch_time": 8333,
-   "ig_reels_video_view_total_time": 9899846,
-   "reels_skip_rate": 38.5
+   "ig_reels_avg_watch_time": 8326,
+   "ig_reels_video_view_total_time": 9900624,
+   "reels_skip_rate": 38.6
   },
   {
    "id": "18128886478848625",
@@ -4941,7 +4958,7 @@
     "profile_links_taps": 0,
     "reach_followers": 0,
     "reach_non_followers": 28,
-    "read": "2026-12-22"
+    "read": "2026-12-23"
    },
    "2026-12-17": {
     "views": 33,
@@ -4959,7 +4976,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 133,
-    "read": "2026-12-22"
+    "read": "2026-12-23"
    },
    "2026-12-18": {
     "views": 194,
@@ -4977,7 +4994,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 152,
-    "read": "2026-12-22"
+    "read": "2026-12-23"
    },
    "2026-12-19": {
     "views": 445,
@@ -4995,7 +5012,7 @@
     "profile_links_taps": 0,
     "reach_followers": 6,
     "reach_non_followers": 340,
-    "read": "2026-12-22"
+    "read": "2026-12-23"
    },
    "2026-12-20": {
     "views": 392,
@@ -5013,7 +5030,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 302,
-    "read": "2026-12-22"
+    "read": "2026-12-23"
    },
    "2026-12-21": {
     "views": 179,
@@ -5031,7 +5048,25 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 139,
-    "read": "2026-12-22"
+    "read": "2026-12-23"
+   },
+   "2026-12-22": {
+    "views": 109,
+    "reach": 80,
+    "accounts_engaged": 0,
+    "total_interactions": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 0,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 4,
+    "reach_non_followers": 76,
+    "read": "2026-12-23"
    }
   }
  }
