@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24 17:55 UTC",
- "updated_epoch": 1798134906,
+ "updated": "2026-12-25 17:55 UTC",
+ "updated_epoch": 1798221308,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 28,
   "follows_count": 10,
-  "media_count": 93
+  "media_count": 94
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -71,7 +71,8 @@
   "2026-12-21": 27,
   "2026-12-22": 27,
   "2026-12-23": 28,
-  "2026-12-24": 28
+  "2026-12-24": 28,
+  "2026-12-25": 28
  },
  "metrics": [
   "views",
@@ -92,231 +93,247 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 123,
+ "calls": 124,
  "reels": [
+  {
+   "id": "17920148631504454",
+   "permalink": "https://www.instagram.com/reel/DhWcNA-zKb8/",
+   "timestamp": "2026-12-25T00:01:16+0000",
+   "caption": "Insomnia Cookies' Chocolate Chunk cookie lists margarine before the butter.",
+   "views": 148,
+   "reach": 115,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6841,
+   "ig_reels_video_view_total_time": 779935,
+   "reels_skip_rate": 44.7
+  },
   {
    "id": "18074687591685098",
    "permalink": "https://www.instagram.com/reel/DhT3crqiKuf/",
    "timestamp": "2026-12-24T00:01:12+0000",
    "caption": "Outback's deep fried items go in a shared fryer with beef tallow.",
-   "views": 1079,
-   "reach": 674,
-   "likes": 5,
+   "views": 1604,
+   "reach": 1043,
+   "likes": 6,
    "comments": 2,
    "shares": 1,
    "saved": 0,
-   "total_interactions": 8,
-   "ig_reels_avg_watch_time": 9412,
-   "ig_reels_video_view_total_time": 6344314,
-   "reels_skip_rate": 38.6
+   "total_interactions": 9,
+   "ig_reels_avg_watch_time": 9467,
+   "ig_reels_video_view_total_time": 9950567,
+   "reels_skip_rate": 40
   },
   {
    "id": "18140320036706686",
    "permalink": "https://www.instagram.com/reel/DhRSpkAw7AL/",
    "timestamp": "2026-12-23T00:01:20+0000",
    "caption": "Boston Market is selling Holiday Catering and Heat & Serve meals, and its websit",
-   "views": 133,
-   "reach": 103,
+   "views": 135,
+   "reach": 104,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5196,
-   "ig_reels_video_view_total_time": 540461,
-   "reels_skip_rate": 66
+   "ig_reels_avg_watch_time": 5349,
+   "ig_reels_video_view_total_time": 561681,
+   "reels_skip_rate": 65.4
   },
   {
    "id": "17910230523353662",
    "permalink": "https://www.instagram.com/reel/DhOt01ZpwRH/",
    "timestamp": "2026-12-22T00:01:18+0000",
    "caption": "Wendy's fries are cooked in soybean oil, plus one or more of canola, corn or cot",
-   "views": 137,
-   "reach": 108,
+   "views": 139,
+   "reach": 109,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5034,
-   "ig_reels_video_view_total_time": 543699,
-   "reels_skip_rate": 60.2
+   "ig_reels_avg_watch_time": 5152,
+   "ig_reels_video_view_total_time": 561673,
+   "reels_skip_rate": 59.6
   },
   {
    "id": "18665558500005529",
    "permalink": "https://www.instagram.com/reel/DhMJBd-HKHT/",
    "timestamp": "2026-12-21T00:00:56+0000",
    "caption": "Starbucks' Snowman Cookie has butter in it, and margarine right after the butter",
-   "views": 229,
-   "reach": 175,
+   "views": 230,
+   "reach": 176,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6648,
-   "ig_reels_video_view_total_time": 1156877,
-   "reels_skip_rate": 43.1
+   "ig_reels_avg_watch_time": 6691,
+   "ig_reels_video_view_total_time": 1170938,
+   "reels_skip_rate": 42.9
   },
   {
    "id": "18103279832664267",
    "permalink": "https://www.instagram.com/reel/DhJkOV9hha7/",
    "timestamp": "2026-12-20T00:01:13+0000",
    "caption": "Jack in the Box's canola blend frying oil has soybean oil in it.",
-   "views": 584,
-   "reach": 454,
+   "views": 585,
+   "reach": 455,
    "likes": 5,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 7426,
-   "ig_reels_video_view_total_time": 3416229,
-   "reels_skip_rate": 35.3
+   "ig_reels_avg_watch_time": 7419,
+   "ig_reels_video_view_total_time": 3420330,
+   "reels_skip_rate": 35.2
   },
   {
    "id": "18079969724772210",
    "permalink": "https://www.instagram.com/reel/DhG_bbMBaNt/",
    "timestamp": "2026-12-19T00:00:51+0000",
    "caption": "Sweetgreen cooks its proteins and veggies in avocado oil and olive oil. Six of i",
-   "views": 254,
-   "reach": 195,
+   "views": 255,
+   "reach": 196,
    "likes": 4,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 7468,
-   "ig_reels_video_view_total_time": 1456288,
-   "reels_skip_rate": 49.2
+   "ig_reels_avg_watch_time": 7437,
+   "ig_reels_video_view_total_time": 1457698,
+   "reels_skip_rate": 49.5
   },
   {
    "id": "18033164975871208",
    "permalink": "https://www.instagram.com/reel/DhEaonUzll3/",
    "timestamp": "2026-12-18T00:01:01+0000",
    "caption": "Dunkin' hash browns can be made with any of five seed oils.",
-   "views": 52,
-   "reach": 153,
+   "views": 53,
+   "reach": 154,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6332,
-   "ig_reels_video_view_total_time": 253286,
-   "reels_skip_rate": 50
+   "ig_reels_avg_watch_time": 6197,
+   "ig_reels_video_view_total_time": 254079,
+   "reels_skip_rate": 51.2
   },
   {
    "id": "18149049445590554",
    "permalink": "https://www.instagram.com/reel/Dg_RDgnTzm1/",
    "timestamp": "2026-12-16T00:00:57+0000",
    "caption": "Dairy Queen's fryer runs on a soybean oil blend.",
-   "views": 195,
-   "reach": 147,
+   "views": 196,
+   "reach": 148,
    "likes": 0,
    "comments": 0,
    "shares": 1,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6584,
-   "ig_reels_video_view_total_time": 987651,
-   "reels_skip_rate": 42.7
+   "ig_reels_avg_watch_time": 6554,
+   "ig_reels_video_view_total_time": 989744,
+   "reels_skip_rate": 43
   },
   {
    "id": "18112735433206548",
    "permalink": "https://www.instagram.com/reel/Dg8sP4cxgne/",
    "timestamp": "2026-12-15T00:00:58+0000",
    "caption": "Papa John's pizza sauce lists sunflower oil right after the tomatoes. The extra ",
-   "views": 182,
-   "reach": 135,
+   "views": 184,
+   "reach": 136,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6692,
-   "ig_reels_video_view_total_time": 890137,
-   "reels_skip_rate": 51.9
+   "ig_reels_avg_watch_time": 6755,
+   "ig_reels_video_view_total_time": 905295,
+   "reels_skip_rate": 52.2
   },
   {
    "id": "18435272503148302",
    "permalink": "https://www.instagram.com/reel/Dg6Hd-ZuBKD/",
    "timestamp": "2026-12-14T00:00:59+0000",
    "caption": "Five chains that fry in beef tallow, in their own words.",
-   "views": 539,
-   "reach": 438,
+   "views": 541,
+   "reach": 439,
    "likes": 6,
    "comments": 0,
    "shares": 1,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 8715,
-   "ig_reels_video_view_total_time": 3808587,
-   "reels_skip_rate": 45.6
+   "ig_reels_avg_watch_time": 8750,
+   "ig_reels_video_view_total_time": 3832613,
+   "reels_skip_rate": 45.5
   },
   {
    "id": "18124160195325752",
    "permalink": "https://www.instagram.com/reel/Dg3ivdmhD16/",
    "timestamp": "2026-12-13T00:01:37+0000",
    "caption": "Raising Cane's fries everything in a blend of soybean and canola oil.",
-   "views": 231,
-   "reach": 175,
+   "views": 232,
+   "reach": 176,
    "likes": 5,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 7379,
-   "ig_reels_video_view_total_time": 1298738,
-   "reels_skip_rate": 34.3
+   "ig_reels_avg_watch_time": 7349,
+   "ig_reels_video_view_total_time": 1300888,
+   "reels_skip_rate": 34.7
   },
   {
    "id": "18502924906104415",
    "permalink": "https://www.instagram.com/reel/Dg093aMSD8F/",
    "timestamp": "2026-12-12T00:00:51+0000",
    "caption": "Same crinkle cut fries, a different fryer oil depending on the country.",
-   "views": 166,
-   "reach": 123,
+   "views": 167,
+   "reach": 124,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7276,
-   "ig_reels_video_view_total_time": 887694,
-   "reels_skip_rate": 53.3
+   "ig_reels_avg_watch_time": 7261,
+   "ig_reels_video_view_total_time": 893127,
+   "reels_skip_rate": 52.8
   },
   {
    "id": "18507344737097851",
    "permalink": "https://www.instagram.com/reel/DgyZFiDOXZ0/",
    "timestamp": "2026-12-11T00:01:00+0000",
    "caption": "Burger King's fryer oil depends on the country you order in.",
-   "views": 145,
-   "reach": 121,
+   "views": 146,
+   "reach": 122,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 8223,
-   "ig_reels_video_view_total_time": 978550,
-   "reels_skip_rate": 37
+   "ig_reels_avg_watch_time": 8190,
+   "ig_reels_video_view_total_time": 982918,
+   "reels_skip_rate": 36.7
   },
   {
    "id": "18115203425335666",
    "permalink": "https://www.instagram.com/reel/Dgv0R-PiGBd/",
    "timestamp": "2026-12-10T00:01:00+0000",
    "caption": "Beef fat at Popeyes is not just an American thing.",
-   "views": 155,
-   "reach": 116,
+   "views": 158,
+   "reach": 117,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8072,
-   "ig_reels_video_view_total_time": 944498,
-   "reels_skip_rate": 50.4
+   "ig_reels_avg_watch_time": 8189,
+   "ig_reels_video_view_total_time": 966372,
+   "reels_skip_rate": 50.8
   },
   {
    "id": "18115806434225944",
@@ -899,16 +916,16 @@
    "permalink": "https://www.instagram.com/reel/DfQi2vEFYkb/",
    "timestamp": "2026-11-03T00:00:47+0000",
    "caption": "Portillo's says its french fries are not vegan, because they're cooked in beef t",
-   "views": 708,
-   "reach": 492,
+   "views": 711,
+   "reach": 494,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 9838,
-   "ig_reels_video_view_total_time": 4801169,
-   "reels_skip_rate": 38
+   "ig_reels_avg_watch_time": 9859,
+   "ig_reels_video_view_total_time": 4831392,
+   "reels_skip_rate": 37.8
   },
   {
    "id": "18644670916012482",
@@ -5011,7 +5028,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 152,
-    "read": "2026-12-24"
+    "read": "2026-12-25"
    },
    "2026-12-19": {
     "views": 445,
@@ -5029,7 +5046,7 @@
     "profile_links_taps": 0,
     "reach_followers": 6,
     "reach_non_followers": 340,
-    "read": "2026-12-24"
+    "read": "2026-12-25"
    },
    "2026-12-20": {
     "views": 392,
@@ -5047,7 +5064,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 302,
-    "read": "2026-12-24"
+    "read": "2026-12-25"
    },
    "2026-12-21": {
     "views": 179,
@@ -5065,7 +5082,7 @@
     "profile_links_taps": 0,
     "reach_followers": 2,
     "reach_non_followers": 139,
-    "read": "2026-12-24"
+    "read": "2026-12-25"
    },
    "2026-12-22": {
     "views": 109,
@@ -5083,7 +5100,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 76,
-    "read": "2026-12-24"
+    "read": "2026-12-25"
    },
    "2026-12-23": {
     "views": 280,
@@ -5101,7 +5118,25 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 205,
-    "read": "2026-12-24"
+    "read": "2026-12-25"
+   },
+   "2026-12-24": {
+    "views": 1482,
+    "reach": 977,
+    "accounts_engaged": 7,
+    "total_interactions": 7,
+    "likes": 5,
+    "comments": 1,
+    "shares": 1,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 3,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 3,
+    "reach_non_followers": 972,
+    "read": "2026-12-25"
    }
   }
  }
