@@ -1295,5 +1295,17 @@
   "share_to_feed": true,
   "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-CM1---Who-took-the-cream-out-of-creamer.mp4",
   "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-CM1.jpg"
+ },
+ {
+  "id": "20261224221800",
+  "at": "2027-01-20 18:00",
+  "at_epoch": 1800489600,
+  "caption": "Oil paint is color mixed into oil. Scientists tested Field with Irises near Arles (1888) and found linseed oil and poppy seed oil. Those oils harden as they react with air, a lot like the seasoning on a cast iron pan.\n\nSource: Heritage Science (2018)\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#vangogh #arthistory #castiron #seedoils",
+  "status": "pending",
+  "label": "SOT VG1 - Van Gogh painted with seed oil.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-VG1---Van-Gogh-painted-with-seed-oil.mp4",
+  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-VG1.jpg"
  }
 ]
