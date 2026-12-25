@@ -1319,5 +1319,17 @@
   "share_to_feed": true,
   "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-PM1---This-can-says-0-g-fat.-Its-oil.mp4",
   "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-PM1.jpg"
+ },
+ {
+  "id": "20261224223049",
+  "at": "2027-01-22 18:00",
+  "at_epoch": 1800662400,
+  "caption": "Ford showed off a car with plastic body panels on August 13, 1941. Soybeans were in the mix, but the exact recipe is lost. World War II ended the project and it was never sold.\n\nSources: The Henry Ford museum, USDA\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#henryford #carhistory #soybeans #seedoils",
+  "status": "pending",
+  "label": "SOT FD1 - Henry Ford made a car out of soybeans.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-FD1---Henry-Ford-made-a-car-out-of-soybeans.mp4",
+  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-FD1.jpg"
  }
 ]
