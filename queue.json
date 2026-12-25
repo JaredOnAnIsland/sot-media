@@ -1235,5 +1235,17 @@
   "share_to_feed": true,
   "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-HF2---3-places-your-seed-oil-hides.mp4",
   "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-HF2.jpg"
+ },
+ {
+  "id": "20261224221602",
+  "at": "2027-01-14 18:00",
+  "at_epoch": 1799971200,
+  "caption": "The original Oreo filling was made with lard. It came out in the 1990s and partially hydrogenated oil went in. That got banned too, so today it's palm and/or canola oil in the US.\n\nSources: Cornell University, FDA, US Oreo label\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#oreo #foodhistory #seedoils #cookies",
+  "status": "pending",
+  "label": "SOT OR1 - Oreos used to have pig fat in them.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-OR1---Oreos-used-to-have-pig-fat-in-them.mp4",
+  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-OR1.jpg"
  }
 ]
