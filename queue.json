@@ -1271,5 +1271,17 @@
   "share_to_feed": true,
   "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-WH1---Margarine-used-to-be-made-from-whales.mp4",
   "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-WH1.jpg"
+ },
+ {
+  "id": "20261224221709",
+  "at": "2027-01-18 18:00",
+  "at_epoch": 1800316800,
+  "caption": "The US rule says mayonnaise has to be at least 65% vegetable oil by weight. In Hellmann's the first ingredient is soybean oil.\n\nSources: 21 CFR 169.140, Hellmann's Real Mayonnaise label\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#mayo #foodlabels #seedoils #soybeanoil",
+  "status": "pending",
+  "label": "SOT MY1 - By law, mayo is mostly oil.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-MY1---By-law-mayo-is-mostly-oil.mp4",
+  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-MY1.jpg"
  }
 ]
