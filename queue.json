@@ -1343,5 +1343,17 @@
   "share_to_feed": true,
   "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-OT1---Theres-oil-in-your-oat-milk.mp4",
   "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-OT1.jpg"
+ },
+ {
+  "id": "20261224223404",
+  "at": "2027-01-24 18:00",
+  "at_epoch": 1800835200,
+  "caption": "The Minnesota Coronary Experiment, 1968 to 1973. The corn oil group's cholesterol dropped about 14%, but they didn't live longer. Some of it was published in 1989. The full data was recovered and published in 2016.\n\nIt was done in state mental hospitals and one nursing home, and part of the data is still missing. It doesn't show that corn oil is harmful or that saturated fat is good for you.\n\nSource: BMJ (2016)\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#nutritionscience #cornoil #seedoils #history",
+  "status": "pending",
+  "label": "SOT MN1 - The seed oil study that sat in a basement.mp4",
+  "thumb_ms": 0,
+  "share_to_feed": true,
+  "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-MN1---The-seed-oil-study-that-sat-in-a-basement.mp4",
+  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-MN1.jpg"
  }
 ]
