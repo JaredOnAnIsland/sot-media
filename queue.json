@@ -933,12 +933,14 @@
   "at": "2026-12-27 18:00",
   "at_epoch": 1798416000,
   "caption": "Grape seeds are a byproduct of the wine industry, and each one is only about 13 to 20 percent oil.\n\nSource: Foods journal, 2024.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#grapeseedoil #seedoils #wine #howitsmade",
-  "status": "posting",
+  "status": "done",
   "label": "SOT H5 - grapeseed oil is wine leftovers.mp4",
   "thumb_ms": 0,
   "share_to_feed": true,
   "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-H5---grapeseed-oil-is-wine-leftovers.mp4",
-  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-H5.jpg"
+  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-H5.jpg",
+  "result": "https://www.instagram.com/reel/DheKlYIyU2G/",
+  "posted_epoch": 1798416108
  },
  {
   "id": "20261101161723",
