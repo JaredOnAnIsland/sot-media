@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30 18:41 UTC",
- "updated_epoch": 1798656116,
+ "updated": "2026-12-31 18:58 UTC",
+ "updated_epoch": 1798743532,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 28,
   "follows_count": 10,
-  "media_count": 99
+  "media_count": 100
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -77,7 +77,8 @@
   "2026-12-27": 28,
   "2026-12-28": 28,
   "2026-12-29": 28,
-  "2026-12-30": 28
+  "2026-12-30": 28,
+  "2026-12-31": 28
  },
  "metrics": [
   "views",
@@ -98,22 +99,38 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 129,
+ "calls": 130,
  "reels": [
+  {
+   "id": "18117625097630252",
+   "permalink": "https://www.instagram.com/reel/Dhl4-H0AiC4/",
+   "timestamp": "2026-12-31T00:00:45+0000",
+   "caption": "KFC South Africa's allergen statement lists palmolein oil for its chicken. Crude",
+   "views": 430,
+   "reach": 290,
+   "likes": 5,
+   "comments": 0,
+   "shares": 2,
+   "saved": 0,
+   "total_interactions": 7,
+   "ig_reels_avg_watch_time": 9406,
+   "ig_reels_video_view_total_time": 2746695,
+   "reels_skip_rate": 33.1
+  },
   {
    "id": "17907567144378043",
    "permalink": "https://www.instagram.com/reel/DhjUMtLqotk/",
    "timestamp": "2026-12-30T00:01:25+0000",
    "caption": "Safflower was first grown for its flowers, which were used to make red and yello",
-   "views": 129,
-   "reach": 110,
-   "likes": 1,
+   "views": 132,
+   "reach": 111,
+   "likes": 2,
    "comments": 0,
    "shares": 1,
    "saved": 0,
-   "total_interactions": 2,
-   "ig_reels_avg_watch_time": 4783,
-   "ig_reels_video_view_total_time": 526211,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 4755,
+   "ig_reels_video_view_total_time": 532657,
    "reels_skip_rate": 52.7
   },
   {
@@ -208,8 +225,8 @@
    "shares": 1,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 9481,
-   "ig_reels_video_view_total_time": 9984361,
+   "ig_reels_avg_watch_time": 9473,
+   "ig_reels_video_view_total_time": 9985539,
    "reels_skip_rate": 40
   },
   {
@@ -841,16 +858,16 @@
    "permalink": "https://www.instagram.com/reel/DfqSziMjfmV/",
    "timestamp": "2026-11-13T00:00:49+0000",
    "caption": "Steak 'n Shake fries in 100% beef tallow. Its own page says the buns still have ",
-   "views": 2005,
-   "reach": 1457,
+   "views": 2006,
+   "reach": 1458,
    "likes": 18,
    "comments": 2,
    "shares": 0,
    "saved": 1,
    "total_interactions": 21,
-   "ig_reels_avg_watch_time": 9729,
-   "ig_reels_video_view_total_time": 13970871,
-   "reels_skip_rate": 36.3
+   "ig_reels_avg_watch_time": 9722,
+   "ig_reels_video_view_total_time": 13971608,
+   "reels_skip_rate": 36.4
   },
   {
    "id": "18108979277238197",
@@ -5221,7 +5238,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 972,
-    "read": "2026-12-30"
+    "read": "2026-12-31"
    },
    "2026-12-25": {
     "views": 190,
@@ -5239,7 +5256,7 @@
     "profile_links_taps": 0,
     "reach_followers": 6,
     "reach_non_followers": 111,
-    "read": "2026-12-30"
+    "read": "2026-12-31"
    },
    "2026-12-26": {
     "views": 144,
@@ -5257,7 +5274,7 @@
     "profile_links_taps": 0,
     "reach_followers": 5,
     "reach_non_followers": 107,
-    "read": "2026-12-30"
+    "read": "2026-12-31"
    },
    "2026-12-27": {
     "views": 370,
@@ -5275,7 +5292,7 @@
     "profile_links_taps": 0,
     "reach_followers": 5,
     "reach_non_followers": 284,
-    "read": "2026-12-30"
+    "read": "2026-12-31"
    },
    "2026-12-28": {
     "views": 1219,
@@ -5293,7 +5310,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 895,
-    "read": "2026-12-30"
+    "read": "2026-12-31"
    },
    "2026-12-29": {
     "views": 209,
@@ -5311,7 +5328,25 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 166,
-    "read": "2026-12-30"
+    "read": "2026-12-31"
+   },
+   "2026-12-30": {
+    "views": 259,
+    "reach": 189,
+    "accounts_engaged": 5,
+    "total_interactions": 5,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 0,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 5,
+    "reach_non_followers": 184,
+    "read": "2026-12-31"
    }
   }
  }
