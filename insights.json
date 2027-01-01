@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31 18:58 UTC",
- "updated_epoch": 1798743532,
+ "updated": "2027-01-01 19:00 UTC",
+ "updated_epoch": 1798830023,
  "api": "v23.0",
  "account": {
   "username": "seedoiltracker",
   "followers_count": 28,
   "follows_count": 10,
-  "media_count": 100
+  "media_count": 101
  },
  "followers_history": {
   "2026-10-20": 14,
@@ -78,7 +78,8 @@
   "2026-12-28": 28,
   "2026-12-29": 28,
   "2026-12-30": 28,
-  "2026-12-31": 28
+  "2026-12-31": 28,
+  "2027-01-01": 28
  },
  "metrics": [
   "views",
@@ -99,23 +100,39 @@
   "ig_reels_avg_watch_time": "ms",
   "ig_reels_video_view_total_time": "ms"
  },
- "calls": 130,
+ "calls": 132,
  "reels": [
+  {
+   "id": "18140924698679899",
+   "permalink": "https://www.instagram.com/reel/Dhodwy6hT8H/",
+   "timestamp": "2027-01-01T00:00:53+0000",
+   "caption": "In corn wet milling, the plants that make corn syrup and starch, a 56 pound bush",
+   "views": 190,
+   "reach": 140,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6333,
+   "ig_reels_video_view_total_time": 880289,
+   "reels_skip_rate": 45.4
+  },
   {
    "id": "18117625097630252",
    "permalink": "https://www.instagram.com/reel/Dhl4-H0AiC4/",
    "timestamp": "2026-12-31T00:00:45+0000",
    "caption": "KFC South Africa's allergen statement lists palmolein oil for its chicken. Crude",
-   "views": 430,
-   "reach": 290,
+   "views": 477,
+   "reach": 329,
    "likes": 5,
    "comments": 0,
    "shares": 2,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 9406,
-   "ig_reels_video_view_total_time": 2746695,
-   "reels_skip_rate": 33.1
+   "ig_reels_avg_watch_time": 9284,
+   "ig_reels_video_view_total_time": 3054688,
+   "reels_skip_rate": 33.5
   },
   {
    "id": "17907567144378043",
@@ -5256,7 +5273,7 @@
     "profile_links_taps": 0,
     "reach_followers": 6,
     "reach_non_followers": 111,
-    "read": "2026-12-31"
+    "read": "2027-01-01"
    },
    "2026-12-26": {
     "views": 144,
@@ -5274,7 +5291,7 @@
     "profile_links_taps": 0,
     "reach_followers": 5,
     "reach_non_followers": 107,
-    "read": "2026-12-31"
+    "read": "2027-01-01"
    },
    "2026-12-27": {
     "views": 370,
@@ -5292,7 +5309,7 @@
     "profile_links_taps": 0,
     "reach_followers": 5,
     "reach_non_followers": 284,
-    "read": "2026-12-31"
+    "read": "2027-01-01"
    },
    "2026-12-28": {
     "views": 1219,
@@ -5310,7 +5327,7 @@
     "profile_links_taps": 0,
     "reach_followers": 4,
     "reach_non_followers": 895,
-    "read": "2026-12-31"
+    "read": "2027-01-01"
    },
    "2026-12-29": {
     "views": 209,
@@ -5328,7 +5345,7 @@
     "profile_links_taps": 0,
     "reach_followers": 3,
     "reach_non_followers": 166,
-    "read": "2026-12-31"
+    "read": "2027-01-01"
    },
    "2026-12-30": {
     "views": 259,
@@ -5346,7 +5363,25 @@
     "profile_links_taps": 0,
     "reach_followers": 5,
     "reach_non_followers": 184,
-    "read": "2026-12-31"
+    "read": "2027-01-01"
+   },
+   "2026-12-31": {
+    "views": 378,
+    "reach": 261,
+    "accounts_engaged": 5,
+    "total_interactions": 5,
+    "likes": 3,
+    "comments": 0,
+    "shares": 2,
+    "saves": 0,
+    "reposts": 0,
+    "replies": 0,
+    "profile_views": 0,
+    "website_clicks": 0,
+    "profile_links_taps": 0,
+    "reach_followers": 3,
+    "reach_non_followers": 262,
+    "read": "2027-01-01"
    }
   }
  }
