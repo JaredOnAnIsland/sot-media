@@ -1003,12 +1003,14 @@
   "at": "2027-01-01 18:00",
   "at_epoch": 1798848000,
   "caption": "Refiners use caustic soda to take gossypol out of crude cottonseed oil. USDA researchers call gossypol a toxic chemical in its pure form, and say refining reduces it.\n\nSources: USDA Agricultural Research Service; AOCS.\n\nFree on iPhone and Android: search Seed Oil Tracker. Link in bio.\n\n#cottonseedoil #seedoils #howitsmade #foodfacts",
-  "status": "posting",
+  "status": "done",
   "label": "SOT H2 - raw cottonseed oil gets washed with lye.mp4",
   "thumb_ms": 0,
   "share_to_feed": true,
   "video_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/SOT-H2---raw-cottonseed-oil-gets-washed-with-lye.mp4",
-  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-H2.jpg"
+  "cover_url": "https://github.com/JaredOnAnIsland/sot-media/releases/download/reels/cover-H2.jpg",
+  "result": "https://www.instagram.com/reel/DhrCkP0KKy_/",
+  "posted_epoch": 1798848066
  },
  {
   "id": "20261101161804",
